@@ -1,7 +1,7 @@
-Template - copy and paste the following, then edit the information between <Angle Brackets>:
+Template - copy and paste the following markdown, then edit the information between <Angle Brackets>:
 
-```### Use Case #<Number>
-* **Use Case Name**: <Use Case Name>
+```
+### Use Case #<Number>: <Use Case Name>
 * **Participating Actors**: <Actors>
 * **Goal**: <Goal>
 * **Trigger**: <Trigger>
@@ -19,8 +19,7 @@ Template - copy and paste the following, then edit the information between <Angl
 
 ## Use Cases
 
-### Use Case #1
-* **Use Case Name**: AddNewHabit
+### Use Case #1: AddNewHabit
 * **Participating Actors**: User
 * **Goal**: User adds a new type of habit
 * **Trigger**: User chooses the New Habit option
