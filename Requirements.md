@@ -1,6 +1,6 @@
 Template:
 
-#### Use Case #1
+### Use Case #1
 * **Use Case Name**: AddNewHabit
 * **Participating Actors**: User
 * **Goal**: User adds a new type of habit
