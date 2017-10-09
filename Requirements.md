@@ -1,6 +1,6 @@
-Template:
+Template - copy and paste the following, then edit the information between <Angle Brackets>:
 
-```### Use Case #1
+```### Use Case #<Number>
 * **Use Case Name**: <Use Case Name>
 * **Participating Actors**: <Actors>
 * **Goal**: <Goal>
@@ -16,6 +16,8 @@ Template:
     2. Things
        1. Stuff
 ```
+
+## Use Cases
 
 ### Use Case #1
 * **Use Case Name**: AddNewHabit
