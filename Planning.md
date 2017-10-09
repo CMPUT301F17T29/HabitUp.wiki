@@ -2,9 +2,9 @@
 
 ### Habit Activities: _Assigned @someone_
 - [ ] Use Case 1: AddNewHabit
-      - Class: Habit
-      - View: HabitList
-      - View: AddHabit
+      * Class: Habit
+      * View: HabitList
+      * View: AddHabit
 - [ ] Use Case 2: ViewHabit
       - Class: Habit
       - View: ViewEditHabit
