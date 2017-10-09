@@ -12,6 +12,6 @@ Template:
     2. Things
 * **Exceptions**:
     1. Stuff
-       1.1 Things
+       1. Things
     2. Things
-       2.1 Stuff
+       1. Stuff
