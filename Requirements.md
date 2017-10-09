@@ -1,21 +1,20 @@
 Template:
 
-```### Use Case #1
-* **Use Case Name**: <Use Case Name>
-* **Participating Actors**: <Actors>
-* **Goal**: <Goal>
-* **Trigger**: <Trigger>
-* **Precondition**:  <Precondition(s): nested ul if more than one>
-* **Postcondition**:  <Postcondition(s): nested ul if more than one>
-* **Basic Flow**:
-    1. Stuff
-    2. Things
-* **Exceptions**:
-    1. Stuff
-       1. Things
-    2. Things
-       1. Stuff
-```
+`### Use Case #1`
+`* **Use Case Name**: <Use Case Name>`
+`* **Participating Actors**: <Actors>`
+`* **Goal**: <Goal>`
+`* **Trigger**: <Trigger>`
+`* **Precondition**:  <Precondition(s): nested ul if more than one>`
+`* **Postcondition**:  <Postcondition(s): nested ul if more than one>`
+`* **Basic Flow**:`
+    `1. Stuff`
+    `2. Things`
+`* **Exceptions**:`
+    `1. Stuff`
+       `1. Things`
+    `2. Things`
+       `1. Stuff`
 
 ### Use Case #1
 * **Use Case Name**: AddNewHabit
