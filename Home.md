@@ -13,7 +13,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 | Shuyang Li    | shuyang2 | acsyl        |
 
 
-#### Links
+## Project Links
 
 * [[Requirements Specification (Use Cases)|Requirements]]
 * [[User Interface Mockup|Interface]]
