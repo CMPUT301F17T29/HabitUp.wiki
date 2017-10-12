@@ -83,3 +83,114 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | System displays the list of habit history filtered by a particular type|
 | **Exceptions** |  |
 
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |14  |
+| **Use Case Name** | ViewSearchedHabitHistory |
+| **Participating Actors** | User |
+| **Goal** | User views a filtered Habit history based on a string to search in Habit event comments |
+| **Trigger** | User choose the ViewSearchedHabitHistory option| 
+| **Precondition** | User knows which string they want to search in habit event comments.|
+| **Postcondition** | On success, system displays the list of habit event|
+| **Basic Flow** | System displays the list of habit event filtered by comments|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |15  |
+| **Use Case Name** | ViewMappedHabitHistory |
+| **Participating Actors** | User |
+| **Goal** | User views a map with their Habit history mapped onto it |
+| **Trigger** | User choose the ViewMappedHabitHistory option| 
+| **Precondition** | User knows which habit events they want to see maps|
+| **Postcondition** | On success, system displays a map with the user Habit history location mapped onto it|
+| **Basic Flow** | System displays a map with the list of habit history from filtered habit history list.|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |16  |
+| **Use Case Name** | ViewMappedFriendsHabitHistory |
+| **Participating Actors** | User |
+| **Goal** | User views a map with their Friends’ Habit history mapped onto it |
+| **Trigger** | User choose the ViewMappedFriendsHabitHistory option| 
+| **Precondition** | 1. User has friends.
+|                  | 2. User knows they want to see their friends' habit history|
+| **Postcondition** | On success, system displays a map with their Friends Habit history mapped onto it|
+| **Basic Flow** | System displays a map with their friends’ list of habit history from habit history list.|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |17  |
+| **Use Case Name** | ViewMapLocalHistory |
+| **Participating Actors** | User |
+| **Goal** | User views a map with all the Habit history from the User and their Friends mapped onto it within 5km of my current location |
+| **Trigger** | User choose the ViewMapLocalHistory option| 
+| **Precondition** | User knows they want to see a map with all the Habit history from the User and their Friends mapped onto it within 5km of my current location|
+| **Postcondition** | On success, system displays a map with the user and their friends location|
+| **Basic Flow** | System displays a map with himself and their friends’ list of habit history from habit history list.|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |18  |
+| **Use Case Name** | SearchForFriends |
+| **Participating Actors** | User |
+| **Goal** | User searches for friends to follow |
+| **Trigger** | User choose the SearchForFriends option| 
+| **Precondition** | 1. User knows which person they want to follow
+|                  | 2. This person exists |
+| **Postcondition** | On success, follow info is stored and a success message is displayed|
+| **Basic Flow** | 1. System prompts the User to enter their friend name they want to follow
+|                | 2. User enters their friends' name
+|                | 3. System search this name in the profile list
+|                | 4. System displays the search results|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |19  |
+| **Use Case Name** | SendFollowRequest |
+| **Participating Actors** | User |
+| **Goal** | User sends a follow request to another User |
+| **Trigger** | User choose the SendFollowRequest option| 
+| **Precondition** | User knows which person they want to send follow request message |
+| **Postcondition** | On success, system display sending request messages success message|
+| **Basic Flow** | 1. System prompts the user to choose the SendFollowRequest option
+|                | 2. User choose SendFollowRequest option
+|                | 3. System send message to the other user
+|                | 4. Waiting for that User decision|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |20  |
+| **Use Case Name** | ApproveFollowRequest |
+| **Participating Actors** | User |
+| **Goal** | User approves a follow request from another User |
+| **Trigger** | User choose the ApproveFollowRequest option| 
+| **Precondition** | 1. Someone has sent a follow request to user
+|                  | 2. User approves the follow request |
+| **Postcondition** | System display success message|
+| **Basic Flow** | 1. User get follow request
+|                | 2. User approve the request
+|                | 3. System stores the user's decision
+|                | 4. System display success message|
+| **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |21  |
+| **Use Case Name** | ViewFriendsHabitHistory |
+| **Participating Actors** | User |
+| **Goal** | User views a Habit history list from the Friends they are following |
+| **Trigger** | User choose the ViewFriendsHabitHistory option| 
+| **Precondition** | User wants to view followed friends habit history |
+| **Postcondition** | System displays all habit event of followers ordered by identifier |
+| **Basic Flow** | 1. System prompts the user to choose the ViewFriendsHabitHistory option
+|                | 2. User chooses this option
+|                | 3. System displays all habit event of followers ordered by identifier |
+| **Exceptions** |  |
+
