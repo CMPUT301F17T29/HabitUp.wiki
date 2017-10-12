@@ -1,5 +1,19 @@
 Template - copy and paste the following markdown, then edit the information between <Angle Brackets>:
 
+    ### Use Case #<Number>: <Use Case Name>
+    * **Participating Actors**: <Actors>
+    * **Goal**: <Goal>
+    * **Trigger**: <Trigger>
+    * **Precondition**:  <Precondition(s): nested ul if more than one>
+    * **Postcondition**:  <Postcondition(s): nested ul if more than one>
+    * **Basic Flow**:
+        1. Stuff
+        2. Things
+    * **Exceptions**:
+        1. Stuff
+           1. Things
+        2. Things
+           1. Stuff
 
 
 |US 01.03.01 |  |
@@ -41,6 +55,18 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Postcondition** | On Success the new profile is created|
 | **Basic Flow** | 1. System prompts user to create their profile:
 |                |      a. User name
-|                | 2. System stores their profile information
+|                |  2. System stores their profile information
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |12  |
+| **Use Case Name** | ViewHabitHistory |
+| **Participating Actors** | User |
+| **Goal** | User views their Habit history |
+| **Trigger** | User chooses the ViewHabitHistory option| 
+| **Precondition** | User wants to view their habit history|
+| **Postcondition** | On Success system displays a reverse chronological order of the habit history|
+| **Basic Flow** | System displays the list of habit history|
+| **Exceptions** |  |
