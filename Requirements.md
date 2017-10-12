@@ -88,14 +88,14 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Precondition** |1.User knows which habit they want to delete|
 |                  |2.The Habit exists|
 | **Postcondition** |On success: 
-|                   |   The habit is deleted|
-|                   |   Any habit events associated with the habit are deleted|
-| **Basic Flow** |System warns user that any habit events associated with the habit will also be deleted|
-|                |System prompts user to proceed|
-|                |System updates habit information|
-|                |System displays success message|
-| **Exceptions** |User cancels the deletion
-|                |System returns to the previous screen|
+|                   |   1.The habit is deleted|
+|                   |   2.Any habit events associated with the habit are deleted|
+| **Basic Flow** |1.System warns user that any habit events associated with the habit will also be deleted|
+|                |2.System prompts user to proceed|
+|                |3.System updates habit information|
+|                |4.System displays success message|
+| **Exceptions** |1.User cancels the deletion|
+|                |2.System returns to the previous screen|
 
 |US |  |
 |:--- | --- |
