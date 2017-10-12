@@ -4,7 +4,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 
 ## Team Members
 
-| Name          | CCID     | Github       |
+| Name          | CCID     | Github ID    |
 | ------------- | -------- | ------------ |
 | Luis Alido    | alido    | alido8592    |
 | Shari Barboza | barboza  | sharibarboza |
