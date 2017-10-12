@@ -97,6 +97,19 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Exceptions** |1.User cancels the deletion|
 |                |2.System returns to the previous screen|
 
+|US  |  |
+|:--- | --- |
+| **Use Case Number** |5  |
+| **Use Case Name** | ViewTodaysHabits |
+| **Participating Actors** | User |
+| **Goal** | User views habits that they have to do for today |
+| **Trigger** | User chooses the ViewTodaysHabits option | 
+| **Precondition** |User has habit event for today|
+| **Postcondition** |On success, User can view the today habit event|
+| **Basic Flow** |Display today habit event|
+| **Exceptions** ||
+
+
 |US |  |
 |:--- | --- |
 | **Use Case Number** |10  |
