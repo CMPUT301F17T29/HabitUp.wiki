@@ -40,7 +40,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Precondition** | User wants to define their profile|
 | **Postcondition** | On Success the new profile is created|
 | **Basic Flow** | 1. System prompts user to create their profile:
-|                      a. User name
+|                |        a. User name
 |                | 2. System stores their profile information
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
