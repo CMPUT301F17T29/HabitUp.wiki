@@ -26,6 +26,6 @@ Template - copy and paste the following markdown, then edit the information betw
 |                  | 2.The HabitEvent exists|
 | **Postcondition** | On Success the HabitEvent is deleted |
 | **Basic Flow** | 1. System prompts user to proceed
-                 | 2. System updates habit event information
-                 | 3. System displays success message |
+|                | 2. System updates habit event information
+|                | 3. System displays success message |
 | **Exceptions** |  |
