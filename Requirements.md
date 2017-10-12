@@ -29,3 +29,18 @@ Template - copy and paste the following markdown, then edit the information betw
 |                | 2. System updates habit event information
 |                | 3. System displays success message |
 | **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |11  |
+| **Use Case Name** | AddProfile |
+| **Participating Actors** | User |
+| **Goal** | User defines their Profile |
+| **Trigger** | User chooses the AddProfile option| 
+| **Precondition** | User wants to define their profile|
+| **Postcondition** | On Success the new profile is created|
+| **Basic Flow** | 1. System prompts user to create their profile:
+|                |    a. User name
+|                | 2. System stores their profile information
+|                | 3. System displays success message |
+| **Exceptions** | If username is not unique, system display a warning message |
