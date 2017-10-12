@@ -15,7 +15,7 @@ Template - copy and paste the following markdown, then edit the information betw
         2. Things
            1. Stuff
 
-|US 01.01.01 |  |
+|US 01.01.01|  |
 |:--- | --- |
 | **Use Case Number** |1  |
 | **Use Case Name** | AddNewHabit |
@@ -60,7 +60,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | Displays habit info |
 | **Exceptions** |  |
 
-|US  |  |
+|US 01.04.01| |
 |:--- | --- |
 | **Use Case Number** |3  |
 | **Use Case Name** | EditHabit |
@@ -78,7 +78,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                | 1.1 System display an error
 
 
-|US  |  |
+|US 01.05.01|  |
 |:--- | --- |
 | **Use Case Number** |4  |
 | **Use Case Name** | DeleteHabit |
@@ -97,7 +97,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Exceptions** |1.User cancels the deletion|
 |                |2.System returns to the previous screen|
 
-|US  |  |
+|US 01.07.01 |  |
 |:--- | --- |
 | **Use Case Number** |5  |
 | **Use Case Name** | ViewTodaysHabits |
@@ -109,7 +109,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** |Display today habit event|
 | **Exceptions** ||
 
-|US  |  |
+|US 01.08.01|  |
 |:--- | --- |
 | **Use Case Number** |6  |
 | **Use Case Name** | ViewHabitOverview |
@@ -121,7 +121,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** |Display User’s habit including how closely I am following its plan|
 | **Exceptions** ||
 
-|US  |  |
+|US 02.01.01 |  |
 |:--- | --- |
 | **Use Case Number** |7  |
 | **Use Case Name** | AddHabitEvent |
@@ -139,7 +139,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                |4.System displays success message|
 | **Exceptions** ||
 
-|US  |  |
+|US 02.04.01|  |
 |:--- | --- |
 | **Use Case Number** |8  |
 | **Use Case Name** | ViewHabitEvent |
@@ -152,20 +152,8 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** |Display the detail of habit event they select |
 | **Exceptions** ||
 
-|US  |  |
-|:--- | --- |
-| **Use Case Number** |8  |
-| **Use Case Name** | ViewHabitEvent |
-| **Participating Actors** | User |
-| **Goal** | User views the details of a HabitEvent |
-| **Trigger** | User choose the ViewHabitEvent option | 
-| **Precondition** |1.User knows which habit event they want to view|
-|                  |2.Habit Event exist|
-| **Postcondition** |On success, user can view the detail of habit event|
-| **Basic Flow** |Display the detail of habit event they select |
-| **Exceptions** ||
 
-|US |  |
+|US 02.05.01|  |
 |:--- | --- |
 | **Use Case Number** |9  |
 | **Use Case Name** | EditHabitEvent |
@@ -181,7 +169,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                |  4.System displays success message|
 | **Exceptions** |  |
 
-|US |  |
+|US 03.01.01|  |
 |:--- | --- |
 | **Use Case Number** |11  |
 | **Use Case Name** | AddProfile |
@@ -196,7 +184,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
 
-|US |  |
+|US 04.01.01|  |
 |:--- | --- |
 | **Use Case Number** |12  |
 | **Use Case Name** | ViewHabitHistory |
@@ -208,7 +196,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | System displays the list of habit history|
 | **Exceptions** |  |
 
-|US |  |
+|US 04.02.01|  |
 |:--- | --- |
 | **Use Case Number** |13  |
 | **Use Case Name** | ViewFilteredHabitHistory |
@@ -221,7 +209,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Exceptions** |  |
 
 
-|US |  |
+|US 04.03.01|  |
 |:--- | --- |
 | **Use Case Number** |14  |
 | **Use Case Name** | ViewSearchedHabitHistory |
@@ -233,7 +221,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | System displays the list of habit event filtered by comments|
 | **Exceptions** |  |
 
-|US |  |
+|US 06.02.01|  |
 |:--- | --- |
 | **Use Case Number** |15  |
 | **Use Case Name** | ViewMappedHabitHistory |
@@ -245,7 +233,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | System displays a map with the list of habit history from filtered habit history list.|
 | **Exceptions** |  |
 
-|US |  |
+|US 06.03.01|  |
 |:--- | --- |
 | **Use Case Number** |16  |
 | **Use Case Name** | ViewMappedFriendsHabitHistory |
@@ -258,7 +246,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | System displays a map with their friends’ list of habit history from habit history list.|
 | **Exceptions** |  |
 
-|US |  |
+|US 06.04.01|  |
 |:--- | --- |
 | **Use Case Number** |17  |
 | **Use Case Name** | ViewMapLocalHistory |
@@ -270,7 +258,7 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | System displays a map with himself and their friends’ list of habit history from habit history list.|
 | **Exceptions** |  |
 
-|US |  |
+|US 05.01.01|  |
 |:--- | --- |
 | **Use Case Number** |18  |
 | **Use Case Name** | SearchForFriends |
@@ -286,7 +274,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                | 4. System displays the search results|
 | **Exceptions** |  |
 
-|US |  |
+|US 05.01.01|  |
 |:--- | --- |
 | **Use Case Number** |19  |
 | **Use Case Name** | SendFollowRequest |
@@ -301,7 +289,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                | 4. Waiting for that User decision|
 | **Exceptions** |  |
 
-|US |  |
+|US 05.02.01|  |
 |:--- | --- |
 | **Use Case Number** |20  |
 | **Use Case Name** | ApproveFollowRequest |
@@ -317,7 +305,7 @@ Template - copy and paste the following markdown, then edit the information betw
 |                | 4. System display success message|
 | **Exceptions** |  |
 
-|US |  |
+|US 05.03.01|  |
 |:--- | --- |
 | **Use Case Number** |21  |
 | **Use Case Name** | ViewFriendsHabitHistory |
