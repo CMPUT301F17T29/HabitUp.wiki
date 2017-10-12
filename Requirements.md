@@ -15,7 +15,7 @@ Template - copy and paste the following markdown, then edit the information betw
         2. Things
            1. Stuff
 
-|US 01.03.01 |  |
+|US 01.01.01 |  |
 |:--- | --- |
 | **Use Case Number** |1  |
 | **Use Case Name** | AddNewHabit |
@@ -46,6 +46,20 @@ Template - copy and paste the following markdown, then edit the information betw
 |                |1d.  Days of the week not provided
 |                |System prompts user for mandatory days of the week
 
+
+|US 01.03.01 |  |
+|:--- | --- |
+| **Use Case Number** |2  |
+| **Use Case Name** | ViewHabit |
+| **Participating Actors** | User |
+| **Goal** | User views Habit details |
+| **Trigger** | User chooses the View Habit option| 
+| **Precondition** | 1. User knows which Habit they want to view
+|                  | 2. The Habit exists|
+| **Postcondition** | On Success the user views the details of the Habit |
+| **Basic Flow** | Displays habit info |
+| **Exceptions** |  |
+
 |US  |  |
 |:--- | --- |
 | **Use Case Number** |3  |
@@ -60,20 +74,28 @@ Template - copy and paste the following markdown, then edit the information betw
 |                |User modifies habit information
 |                |System stores habit info
 |                |System displays success message
-| **Exceptions** |  |
+| **Exceptions** | 1.Edit habit name to the name has existed
+|                | 1.1 System display an error
 
-|US 01.03.01 |  |
+
+|US  |  |
 |:--- | --- |
-| **Use Case Number** |2  |
-| **Use Case Name** | ViewHabit |
+| **Use Case Number** |4  |
+| **Use Case Name** | DeleteHabit |
 | **Participating Actors** | User |
-| **Goal** | User views Habit details |
-| **Trigger** | User chooses the View Habit option| 
-| **Precondition** | 1. User knows which Habit they want to view
-|                  | 2. The Habit exists|
-| **Postcondition** | On Success the user views the details of the Habit |
-| **Basic Flow** | Displays habit info |
-| **Exceptions** |  |
+| **Goal** | The selected Habit is deleted |
+| **Trigger** |User chooses the delete option| 
+| **Precondition** |1.User knows which habit they want to delete|
+|                  |2.The Habit exists|
+| **Postcondition** |On success: 
+|                   |   The habit is deleted|
+|                   |   Any habit events associated with the habit are deleted|
+| **Basic Flow** |System warns user that any habit events associated with the habit will also be deleted|
+|                |System prompts user to proceed|
+|                |System updates habit information|
+|                |System displays success message|
+| **Exceptions** |User cancels the deletion
+|                |System returns to the previous screen|
 
 |US |  |
 |:--- | --- |
