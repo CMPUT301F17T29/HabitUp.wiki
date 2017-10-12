@@ -15,6 +15,8 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** | Displays habit info |
 | **Exceptions** |  |
 
+|US |  |
+|:--- | --- |
 | **Use Case Number** |10  |
 | **Use Case Name** | DeleteHabitEvent |
 | **Participating Actors** | User |
