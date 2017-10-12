@@ -23,8 +23,8 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Participating Actors** | User |
 | **Goal** | User views Habit details |
 | **Trigger** | User chooses the View Habit option| 
-| **Precondition** | 1.User knows which Habit they want to view
-|                  | 2.The Habit exists|
+| **Precondition** | 1. User knows which Habit they want to view
+|                  | 2. The Habit exists|
 | **Postcondition** | On Success the user views the details of the Habit |
 | **Basic Flow** | Displays habit info |
 | **Exceptions** |  |
@@ -53,9 +53,9 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Trigger** | User chooses the AddProfile option| 
 | **Precondition** | User wants to define their profile|
 | **Postcondition** | On Success the new profile is created|
-| **Basic Flow** | 1. System prompts user to create their profile:
-|                |      a. User name
-|                |  2. System stores their profile information
+| **Basic Flow** | 1. System prompts user to create their profile: 
+|                | a. User name
+|                | 2. System stores their profile information
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
 
@@ -70,3 +70,16 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Postcondition** | On Success system displays a reverse chronological order of the habit history|
 | **Basic Flow** | System displays the list of habit history|
 | **Exceptions** |  |
+
+|US |  |
+|:--- | --- |
+| **Use Case Number** |13  |
+| **Use Case Name** | ViewFilteredHabitHistory |
+| **Participating Actors** | User |
+| **Goal** | User views a Habit history filtered by Habit |
+| **Trigger** | User chooses the ViewFilteredHabitHistory option| 
+| **Precondition** | User knows which particular type they want to search in habit history|
+| **Postcondition** | On success, system displays the list of habit history, filtered by habit type in reverse chronological order|
+| **Basic Flow** | System displays the list of habit history filtered by a particular type|
+| **Exceptions** |  |
+
