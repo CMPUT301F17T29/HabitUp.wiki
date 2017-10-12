@@ -109,20 +109,76 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Basic Flow** |Display today habit event|
 | **Exceptions** ||
 
+|US  |  |
+|:--- | --- |
+| **Use Case Number** |6  |
+| **Use Case Name** | ViewHabitOverview |
+| **Participating Actors** | User |
+| **Goal** | User views a graphical and statistical habit status indicator |
+| **Trigger** | User choose the ViewHabitOverview option | 
+| **Precondition** |User has habits|
+| **Postcondition** |On success, User can view the detail of habit|
+| **Basic Flow** |Display User’s habit including how closely I am following its plan|
+| **Exceptions** ||
+
+|US  |  |
+|:--- | --- |
+| **Use Case Number** |7  |
+| **Use Case Name** | AddHabitEvent |
+| **Participating Actors** | User |
+| **Goal** | User adds a HabitEvent |
+| **Trigger** | User choose the AddHabitEvent option | 
+| **Precondition** |User knows which habit they select and they want to add habit events including comments(optional) and photograph(optional)|
+| **Postcondition** |On success, new habit event is stored and a success message is displayed|
+| **Basic Flow** |1.System prompts the User to enter for the habit: |
+|                |    a.comments(optional)|
+|                |    b.photograph(optional)|
+|                |    c.Current location(optional)|
+|                |2.User enters habit event information|
+|                |3.System stores habit event information|
+|                |4.System displays success message|
+| **Exceptions** ||
+
+|US  |  |
+|:--- | --- |
+| **Use Case Number** |8  |
+| **Use Case Name** | ViewHabitEvent |
+| **Participating Actors** | User |
+| **Goal** | User views the details of a HabitEvent |
+| **Trigger** | User choose the ViewHabitEvent option | 
+| **Precondition** |1.User knows which habit event they want to view|
+|                  |2.Habit Event exist|
+| **Postcondition** |On success, user can view the detail of habit event|
+| **Basic Flow** |Display the detail of habit event they select |
+| **Exceptions** ||
+
+|US  |  |
+|:--- | --- |
+| **Use Case Number** |8  |
+| **Use Case Name** | ViewHabitEvent |
+| **Participating Actors** | User |
+| **Goal** | User views the details of a HabitEvent |
+| **Trigger** | User choose the ViewHabitEvent option | 
+| **Precondition** |1.User knows which habit event they want to view|
+|                  |2.Habit Event exist|
+| **Postcondition** |On success, user can view the detail of habit event|
+| **Basic Flow** |Display the detail of habit event they select |
+| **Exceptions** ||
 
 |US |  |
 |:--- | --- |
-| **Use Case Number** |10  |
-| **Use Case Name** | DeleteHabitEvent |
+| **Use Case Number** |9  |
+| **Use Case Name** | EditHabitEvent |
 | **Participating Actors** | User |
-| **Goal** | User deletes a HabitEvent |
-| **Trigger** | User chooses the DeleteHabitEvent option| 
+| **Goal** | User edits the details of a HabitEvent |
+| **Trigger** |User choose the EditHabitEvent option| 
 | **Precondition** | 1.User knows which HabitEvent they want to view
 |                  | 2.The HabitEvent exists|
-| **Postcondition** | On Success the HabitEvent is deleted |
-| **Basic Flow** | 1. System prompts user to proceed
-|                | 2. System updates habit event information
-|                | 3. System displays success message |
+| **Postcondition** | On success, modified habit event is stored and a success message is displayed |
+| **Basic Flow** | 1.Display habit event info|
+|                | 2.User modifies habit event information (comments, photograph,current location)|
+|                | 3.System stores habit event info |
+|                |  4.System displays success message|
 | **Exceptions** |  |
 
 |US |  |
@@ -134,8 +190,8 @@ Template - copy and paste the following markdown, then edit the information betw
 | **Trigger** | User chooses the AddProfile option| 
 | **Precondition** | User wants to define their profile|
 | **Postcondition** | On Success the new profile is created|
-| **Basic Flow** | 1. System prompts user to create their profile: 
-|                | a. User name
+| **Basic Flow** | 1. The system prompts user to create their profile: 
+|                | a. Username
 |                | 2. System stores their profile information
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
