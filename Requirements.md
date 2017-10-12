@@ -15,6 +15,52 @@ Template - copy and paste the following markdown, then edit the information betw
         2. Things
            1. Stuff
 
+|US 01.03.01 |  |
+|:--- | --- |
+| **Use Case Number** |1  |
+| **Use Case Name** | AddNewHabit |
+| **Participating Actors** | User |
+| **Goal** | User adds a new type of habit |
+| **Trigger** | User chooses the New Habit option| 
+| **Precondition** | User knows the name of the habit, reason for the habit, a date to start, and what days of the week it should occur|
+| **Postcondition** | On success, new habit is stored and a success message is displayed|
+| **Basic Flow** |1.The system prompts the User to enter for the habit: 
+|                |1.a name (max 20 chars) 
+|                |1.b reason
+|                |1.c start date
+|                |1.d days of the week for the habit to occur
+|                |2.User enters habit information
+|                |3.System stores habit information
+|                |4.System displays success message
+| **Exceptions** | 1a.  Habit name already exists
+|                |System displays an error
+|                |System returns to step 1
+|                |1a.  Habit name not provided
+|                |System prompts user for mandatory habit name
+|                |1b.  Reason not provided
+|                |System prompts user for mandatory reason
+|                |1c.  Start date not provided
+|                |System prompts user for mandatory start date
+|                |1c.  Start date before today
+|                |System prompts user that start date must be at least today
+|                |1d.  Days of the week not provided
+|                |System prompts user for mandatory days of the week
+
+|US  |  |
+|:--- | --- |
+| **Use Case Number** |3  |
+| **Use Case Name** | EditHabit |
+| **Participating Actors** | User |
+| **Goal** | User edit a habit |
+| **Trigger** | User choose the EditHabit option| 
+| **Precondition** | 1.User knows which habit they want to edit|
+|                  | 2.The Habit exists|
+| **Postcondition** | On success, modified habit is stored and a success message is displayed|
+| **Basic Flow** |Display habit info
+|                |User modifies habit information
+|                |System stores habit info
+|                |System displays success message
+| **Exceptions** |  |
 
 |US 01.03.01 |  |
 |:--- | --- |
