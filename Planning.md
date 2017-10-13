@@ -59,8 +59,8 @@ By the time we are working on Project 5, we should be well into the workflow and
    * View: HabitHistory
 
 ### User Activities: 
-- [ ] Use Case 11: AddProfile - _Assigned @someone1, @someone2_
-   * Class: UserProfile
+- [ ] Use Case 11: AddUserAccount - _Assigned @someone1, @someone2_
+   * Class: UserAccount
    * View: Login
    * View: Signup
    * View: UserHomeView
@@ -69,11 +69,11 @@ By the time we are working on Project 5, we should be well into the workflow and
    * Class: HabitEvent
    * View: UserHabitHistory
 
-- [ ] Use Case 13: FilterHabitHistory - _Assigned @someone3, @someone4_
+- [ ] Use Case 13: ViewFilteredHabitHistory - _Assigned @someone3, @someone4_
    * Class: HabitEvent
    * View: UserHabitHistory
 
-- [ ] Use Case 14: SearchHabitHistory - _Assigned @someone4, @someone5_
+- [ ] Use Case 14: ViewSearchedHabitHistory - _Assigned @someone4, @someone5_
    * Class: HabitEvent
    * View: UserHabitHistory
 
@@ -82,25 +82,25 @@ By the time we are working on Project 5, we should be well into the workflow and
 ## Milestone 5: Mon, 4 Dec
 
 ### User Home View
-- [ ] Use Case 6: ViewHabitStats - _Assigned @someone1_
+- [ ] Use Case 6: ViewHabitsOverview - _Assigned @someone1_
    * Class: Habit
    * View: ViewHabitStats
 
 ### Map Activities: 
-- [ ] Use Case 15: MapUserHabitHistory - _Assigned @someone2_
+- [ ] Use Case 15: ViewMappedHabitHistory - _Assigned @someone2_
    * Class: HabitEvent
    * View: ViewMap
 
-- [ ] Use Case 16: MapFriendsHistory - _Assigned @someone3_
+- [ ] Use Case 16: ViewMappedFriendsHistory - _Assigned @someone3_
    * Class: HabitEvent
    * View: ViewMap
 
-- [ ] Use Case 17: MapRadiusHabit - _Assigned @someone4_
+- [ ] Use Case 17: ViewMappedLocalHabitHistory - _Assigned @someone4_
    * Class: HabitEvent
    * View: ViewMap
 
 ### Friend Activities: 
-- [ ] Use Case 18: FindFriends - _Assigned @someone5_
+- [ ] Use Case 18: SearchForFriends - _Assigned @someone5_
    * Class: UserProfile
    * View: FindFriends
 
