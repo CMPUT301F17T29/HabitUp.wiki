@@ -1,3 +1,3 @@
-![](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/Storyboard.png)
+![](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/StoryBoard.png)
 
-[Full Size Image](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/Storyboard.png)
+[Full Size Image](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/StoryBoard.png)
