@@ -1,4 +1,7 @@
-| **Use Case 1** | AddNewHabit |
+**Table of Contents**
+* [AddNewHabit](#AddNewHabit)
+
+| **Use Case 1** | #### AddNewHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.01.01, US 01.02.01, US 01.06.01 |
 | **Participating Actors** | User |
