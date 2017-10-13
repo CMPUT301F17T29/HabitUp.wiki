@@ -12,6 +12,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 | Ty Heise      | theise   | tyheise      |
 | Shuyang Li    | shuyang2 | acsyl        |
 
+**TA**: Chi Zhang
 
 ## Project Links
 
