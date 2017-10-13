@@ -18,14 +18,14 @@
 |                | 10. System displays success message |
 | **Exceptions** | If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding. |
 | **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
-| **Constraints** | Habit name must not be more than 20 characters |
-|                 | Habit name must be unique |
-|                 | Habit name is required |
-|                 | Habit reason is required |
-|                 | Habit reason must not be more than 30 characters |
-|                 | Start date is required |
-|                 | Start date must be on today's date or later |
-|                 | At least one day of the week must be selected |
+| **Constraints** | 2a. Habit name is required |
+|                 | 2b. Habit name must be unique |
+|                 | 2c. Habit name must not be more than 20 characters |
+|                 | 4a. Habit reason is required |
+|                 | 4b. Habit reason must not be more than 30 characters |
+|                 | 6a. Start date is required |
+|                 | 6b. Start date must be on today's date or later |
+|                 | 8a. At least one day of the week must be selected |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
