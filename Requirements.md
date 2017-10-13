@@ -41,7 +41,7 @@
 | **Trigger** | User chooses the View Habit option| 
 | **Precondition** | User knows which Habit they want to view; Habit must exist |
 | **Postcondition** | On Success the user views the details of the Habit |
-| **Basic Flow** | System displays Habit info |
+| **Basic Flow** | 1. System displays Habit info |
 | **Exceptions** |  |
 | **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
@@ -173,6 +173,7 @@
 |                |    * System displays an error message and prompts the User to select another photo |
 |                | 8. Location data is disabled or cannot be retrieved |
 |                |    * System displays an error message and notifies the User that location tagging was unsuccessful |
+|                | If any of the Constraints are violated, System displays an error message and prompts the User to correct their inputs before proceeding. |
 | **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
 | **Constraints** | 4a. Comment must be no more than 20 characters |
 |                 | 6a. Photo must be less than 65536 bytes |
@@ -185,16 +186,16 @@
 
 | **Use Case 8** | ViewHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.04.01|
+| **Related User Story** | US 02.04.01 |
 | **Participating Actors** | User |
 | **Goal** | User views the details of a HabitEvent |
 | **Trigger** | User choose the ViewHabitEvent option | 
-| **Precondition** |1.User knows which habit event they want to view|
-|                  |2.Habit Event exist|
-| **Postcondition** |On success, user can view the detail of habit event|
-| **Basic Flow** |Display the detail of habit event they select |
-| **Exceptions** ||
-| **Qualities** |  |
+| **Precondition** | 1. User knows which HabitEvent they want to view |
+|                  | 2. The HabitEvent exists |
+| **Postcondition** | On success, User views the details of the HabitEvent |
+| **Basic Flow** | 1. System displays HabitEvent details |
+| **Exceptions** |  |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -204,19 +205,57 @@
 
 | **Use Case 9** | EditHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.05.01|
-| **Participating Actors** | User |
+| **Related User Story** | US 02.05.01, US 02.02.01, US 02.07.01 |
+| **Participating Actors** | User, System Administrator |
 | **Goal** | User edits the details of a HabitEvent |
-| **Trigger** |User choose the EditHabitEvent option| 
-| **Precondition** | 1.User knows which HabitEvent they want to view
-|                  | 2.The HabitEvent exists|
-| **Postcondition** | On success, modified habit event is stored and a success message is displayed |
-| **Basic Flow** | 1.Display habit event info|
-|                | 2.User modifies habit event information (comments, photograph,current location)|
-|                | 3.System stores habit event info |
-|                |  4.System displays success message|
-| **Exceptions** |  |
-| **Qualities** |  |
+| **Trigger** | User chooses the EditHabitEvent option |  
+| **Precondition** | 1. User knows which HabitEvent they want to edit |
+|                  | 2. The HabitEvent exists |
+| **Postcondition** | On success, the HabitEvent is updated and a success message is displayed |
+| **Basic Flow** | 1. System displays Habit that the HabitEvent is associated with |
+|                | 2. User optionally modifies the Habit to categorize the HabitEvent as |
+|                | 3. System displays HabitEvent comment
+|                | 4. User optionally modifies the HabitEvent comment
+|                | 5. System displays the HabitEvent photograph
+|                | 6. User optionally modifies the HabitEvent photograph
+|                | 7. System displays the HabitEvent location, if any
+|                | 8. User optionally modifies the HabitEvent location
+|                | 9. System updates HabitEvent info |
+|                | 10. System displays success message |
+| **Exceptions** | 4. Comment contains inadmissible characters |
+|                |    * System displays an error message and prompts the User to correct the comment input |
+|                | 6. Photo is corrupt or cannot be attached |
+|                |    * System displays an error message and prompts the User to select another photo |
+|                | 8. Location data is disabled or cannot be retrieved |
+|                |    * System displays an error message and notifies the User that location tagging was unsuccessful |
+|                | If any of the Constraints are violated, System displays an error message and prompts the User to correct their inputs before proceeding. |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Constraints** | 4a. Comment must be no more than 20 characters |
+|                 | 6a. Photo must be less than 65536 bytes |
+|                 | 8a. Location data must be active and available |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+| **Use Case 10** | DeleteHabitEvent |
+|:--- | :--- |
+| **Related User Story** | US 02.06.01 |
+| **Participating Actors** | User |
+| **Goal** | The selected HabitEvent is deleted |
+| **Trigger** | User chooses the Delete Habit Event option |
+| **Precondition** | 1. User knows which HabitEvent they want to delete |
+|                  | 2. The HabitEvent exists |
+| **Postcondition** |On success: 
+|                   |   1. The HabitEvent is deleted |
+| **Basic Flow** | 1. System warns User that HabitEvent will be deleted |
+|                | 2. System prompts User to proceed |
+|                | 3. System removes HabitEvent |
+|                | 4. System displays success message |
+| **Exceptions** | 2. User cancels the deletion |
+|                |    * System returns to the previous screen |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -224,21 +263,30 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case 11** | AddProfile |
+| **Use Case 11** | AddUserProfile |
 |:--- | :--- |
-| **Related User Story** | US 03.01.01|
+| **Related User Story** | US 03.01.01 |
 | **Participating Actors** | User |
-| **Goal** | User defines their Profile |
-| **Trigger** | User chooses the AddProfile option| 
-| **Precondition** | User wants to define their profile|
-| **Postcondition** | On Success the new profile is created|
-| **Basic Flow** | 1. The system prompts user to create their profile: 
-|                | a. Username
-|                | 2. System stores their profile information
-|                | 3. System displays success message |
-| **Exceptions** | If username is not unique, system display a warning message |
-| **Qualities** |  |
-| **Constraints** |  |
+| **Goal** | User defines their UserProfile |
+| **Trigger** | User chooses the AddUserProfile option| 
+| **Precondition** |  |
+| **Postcondition** | On success, the new UserProfile is created |
+| **Basic Flow** | 1. System prompts User to enter a username
+|                | 2. User enters a username
+|                | 3. System prompts User to enter their real name
+|                | 4. User enters their real name
+|                | 5. System prompts User to attach a profile photo
+|                | 6. User optionally attaches a profile photo
+|                | 7. System creates UserProfile
+|                | 8. System displays success message |
+| **Exceptions** | 5. Photo is corrupt or cannot be attached |
+|                |    * System displays an error message and prompts the User to select another photo |
+|                | If a Constraint is violated, System displays an error message and prompts the User to correct their inputs before proceeding |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Constraints** | 2a. Username must be unique |
+|                 | 2b. Username must be no more than 15 characters |
+|                 | 2c. Username must begin with a character |
+|                 | 2d. Username must not contain illegal characters |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -247,15 +295,15 @@
 
 | **Use Case 12** | ViewHabitHistory |
 |:--- | :--- |
-| **Related User Story** | US 04.01.01|
+| **Related User Story** | US 04.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User views their Habit history |
 | **Trigger** | User chooses the ViewHabitHistory option| 
-| **Precondition** | User wants to view their habit history|
-| **Postcondition** | On Success system displays a reverse chronological order of the habit history|
-| **Basic Flow** | System displays the list of habit history|
+| **Precondition** |  |
+| **Postcondition** | On success, System displays a reverse chronological order of the Habit history |
+| **Basic Flow** | 1. System displays the list of HabitEvents in reverse chronological order; or if no HabitEvents exist for the User, a message stating that they have no history |
 | **Exceptions** |  |
-| **Qualities** |  |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -265,51 +313,52 @@
 
 | **Use Case 13** | ViewFilteredHabitHistory |
 |:--- | :--- |
-| **Related User Story** | US 04.02.01|
+| **Related User Story** | US 04.02.01 |
 | **Participating Actors** | User |
-| **Goal** | User views a Habit history filtered by Habit |
-| **Trigger** | User chooses the ViewFilteredHabitHistory option| 
-| **Precondition** | User knows which particular type they want to search in habit history|
-| **Postcondition** | On success, system displays the list of habit history, filtered by habit type in reverse chronological order|
-| **Basic Flow** | System displays the list of habit history filtered by a particular type|
+| **Goal** | User views their Habit history filtered by Habit |
+| **Trigger** | User chooses the ViewFilteredHabitHistory option | 
+| **Precondition** | User knows the Habit by which to filter their Habit History |
+| **Postcondition** | On success, System displays a reverse chronological order of the Habit history, filtered to only include the Habit by which the User filtered |
+| **Basic Flow** | 1. System displays the list of HabitEvents in reverse chronological order filtered by chosen Habit; or if no HabitEvents exist in that Habit for the User, a message stating that they have no history for that Habit |
 | **Exceptions** |  |
-| **Qualities** |  |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
-| **Extends** |  |
+| **Extends** | ViewHabitHistory |
 | **Related Artifacts** |  |
 | **Notes** |  |
 | **Open Issues** |  |
 
 | **Use Case 14** | ViewSearchedHabitHistory |
 |:--- | :--- |
-| **Related User Story** | US 04.03.01|
+| **Related User Story** | US 04.03.01 |
 | **Participating Actors** | User |
-| **Goal** | User views a filtered Habit history based on a string to search in Habit event comments |
-| **Trigger** | User choose the ViewSearchedHabitHistory option| 
-| **Precondition** | User knows which string they want to search in habit event comments.|
-| **Postcondition** | On success, system displays the list of habit event|
-| **Basic Flow** | System displays the list of habit event filtered by comments|
+| **Goal** | User views a filtered Habit history based on a string to search in HabitEvent comments |
+| **Trigger** | User chooses the ViewSearchedHabitHistory option | 
+| **Precondition** | User knows which string they want to search in HabitEvent comments.|
+| **Postcondition** | On success, System displays a reverse chronological order list of HabitEvent which contain the specified string in its comment |
+| **Basic Flow** | 1. System displays the list of HabitEvents in reverse chronological order filtered by matched search string in comment; or if no HabitEvents exist with that search string in the comment for the User, a message stating that no HabitEvents were found |
 | **Exceptions** |  |
-| **Qualities** |  |
-| **Constraints** |  |
+| **Qualities** | System is responsive and reactive. |
+| **Constraints** | Search string must be less than 20 characters. |
 | **Includes** |  |
-| **Extends** |  |
+| **Extends** | ViewHabitHistory |
 | **Related Artifacts** |  |
 | **Notes** |  |
 | **Open Issues** |  |
 
 | **Use Case 15** | ViewMappedHabitHistory |
 |:--- | :--- |
-| **Related User Story** | US 06.02.01|
+| **Related User Story** | US 06.02.01 |
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Habit history mapped onto it |
-| **Trigger** | User choose the ViewMappedHabitHistory option| 
-| **Precondition** | User knows which habit events they want to see maps|
-| **Postcondition** | On success, system displays a map with the user Habit history location mapped onto it|
-| **Basic Flow** | System displays a map with the list of habit history from filtered habit history list.|
-| **Exceptions** |  |
-| **Qualities** |  |
+| **Trigger** | User choose the ViewMappedHabitHistory option | 
+| **Precondition** |  |
+| **Postcondition** | On success, System displays a map with the User's HabitEvents' locations mapped onto it |
+| **Basic Flow** | 1. System displays a map with HabitEvent location information mapped onto it. |
+| **Exceptions** | 1. No HabitEvents with location data exist for the User |
+|                |    * System displays an error message stating that no location information has been saved, and the User's current location will be displayed on the map, or if location data is disabled, a zoomed out world map |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -319,16 +368,16 @@
 
 | **Use Case 16** | ViewMappedFriendsHabitHistory |
 |:--- | :--- |
-| **Related User Story** | US 06.03.01|
+| **Related User Story** | US 06.03.01 |
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Friends’ Habit history mapped onto it |
 | **Trigger** | User choose the ViewMappedFriendsHabitHistory option| 
-| **Precondition** | 1. User has friends.
-|                  | 2. User knows they want to see their friends' habit history|
-| **Postcondition** | On success, system displays a map with their Friends Habit history mapped onto it|
-| **Basic Flow** | System displays a map with their friends’ list of habit history from habit history list.|
-| **Exceptions** |  |
-| **Qualities** |  |
+| **Precondition** |  |
+| **Postcondition** | On success, System displays a map with their Friends' Habit history mapped onto it |
+| **Basic Flow** | 1. System displays a map with their friends’ HabitEvents mapped onto it. |
+| **Exceptions** | 1. User has no Friends |
+|                |    * System displays an error message stating that there are no Users on the User's Friends list, and the User's current location will be displayed on the map, or if location data is disabled, a zoomed out world map |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -336,17 +385,18 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case 17** | ViewMapLocalHistory |
+| **Use Case 17** | ViewMappedLocalHistory |
 |:--- | :--- |
-| **Related User Story** | US 06.04.01|
+| **Related User Story** | US 06.04.01 |
 | **Participating Actors** | User |
-| **Goal** | User views a map with all the Habit history from the User and their Friends mapped onto it within 5km of my current location |
+| **Goal** | User views a map of a 5 km radius from their current location with their own Habit history and their Friends' Habit history mapped onto it |
 | **Trigger** | User choose the ViewMapLocalHistory option| 
-| **Precondition** | User knows they want to see a map with all the Habit history from the User and their Friends mapped onto it within 5km of my current location|
-| **Postcondition** | On success, system displays a map with the user and their friends location|
-| **Basic Flow** | System displays a map with himself and their friends’ list of habit history from habit history list.|
-| **Exceptions** |  |
-| **Qualities** |  |
+| **Precondition** | User's current location data can be retrieved |
+| **Postcondition** | On success, System displays a map of a 5 km radius from User's current location with their own Habit history and their Friends' Habit history mapped onto it |
+| **Basic Flow** | 1. System displays a map with User's and Friends' HabitEvents which have a location tag within 5 km of the User's current location mapped onto it |
+| **Exceptions** | 1. No HabitEvents with location data exist for the User and their Friends |
+|                |    * System displays an error message stating that no location information has been saved for their own HabitEvents or any of their Friends', and the User's current location will be displayed on the map, or if location data is disabled, a zoomed out world map |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -356,20 +406,20 @@
 
 | **Use Case 18** | SearchForFriends |
 |:--- | :--- |
-| **Related User Story** | US 05.01.01|
+| **Related User Story** | US 05.01.01 |
 | **Participating Actors** | User |
-| **Goal** | User searches for friends to follow |
-| **Trigger** | User choose the SearchForFriends option| 
-| **Precondition** | 1. User knows which person they want to follow
-|                  | 2. This person exists |
-| **Postcondition** | On success, follow info is stored and a success message is displayed|
-| **Basic Flow** | 1. System prompts the User to enter their friend name they want to follow
-|                | 2. User enters their friends' name
-|                | 3. System search this name in the profile list
-|                | 4. System displays the search results|
-| **Exceptions** |  |
+| **Goal** | User finds a list of potential Friends to follow |
+| **Trigger** | User chooses the SearchForFriends option |
+| **Precondition** | 1. User knows who they want to search for, either by username or real name |
+| **Postcondition** | On success, a list of matches for the search is displayed. |
+| **Basic Flow** | 1. System prompts the User to enter a search string to find other Users
+|                | 2. User enters a search string - username or real name
+|                | 3. System searches for matches in UserProfiles in both usernames and real names
+|                | 4. System displays the search results |
+| **Exceptions** | If any Constraints are violated, System displays an error message and prompts the User to correct their inputs before proceeding |
 | **Qualities** |  |
-| **Constraints** |  |
+| **Constraints** | 2. Search string must be fewer than 15 characters |
+|                 | 2. Search string must not contain inadmissible characters |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -378,7 +428,7 @@
 
 | **Use Case 19** | SendFollowRequest |
 |:--- | :--- |
-| **Related User Story** | US 05.01.01|
+| **Related User Story** | US 05.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User sends a follow request to another User |
 | **Trigger** | User choose the SendFollowRequest option| 
