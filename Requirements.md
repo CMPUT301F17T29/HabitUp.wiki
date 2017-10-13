@@ -1,4 +1,4 @@
-| **Use Case** |1: AddNewHabit |
+| **Use Case 1** | AddNewHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.01.01, US 01.02.01, US 01.06.01, |
 | **Participating Actors** | User |
@@ -33,7 +33,7 @@
 | **Open Issues** |  |
 
 
-| **Use Case** |2: ViewHabit |
+| **Use Case 2** | ViewHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.03.01 | 
 | **Participating Actors** | User |
@@ -51,7 +51,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 3: EditHabit |
+| **Use Case 3** | EditHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.04.01, US 01.06.01 |
 | **Participating Actors** | User |
@@ -86,7 +86,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 4: DeleteHabit |
+| **Use Case 4** | DeleteHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.05.01|
 | **Participating Actors** | User |
@@ -112,7 +112,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 5: ViewTodaysHabits |
+| **Use Case 5** | ViewTodaysHabits |
 |:--- | :--- |
 | **Related User Story** | US 01.07.01 |
 | **Participating Actors** | User |
@@ -131,7 +131,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 6: ViewHabitOverview |
+| **Use Case 6** | ViewHabitOverview |
 |:--- | :--- |
 | **Related User Story** | US 01.08.01|
 | **Participating Actors** | User |
@@ -149,7 +149,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 7: AddHabitEvent |
+| **Use Case 7** | AddHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.01.01, US 02.07.01 |
 | **Participating Actors** | User, System Administrator |
@@ -183,7 +183,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 8: ViewHabitEvent |
+| **Use Case 8** | ViewHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.04.01|
 | **Participating Actors** | User |
@@ -202,7 +202,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 9: EditHabitEvent |
+| **Use Case 9** | EditHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.05.01|
 | **Participating Actors** | User |
@@ -224,7 +224,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 11: AddProfile |
+| **Use Case 11** | AddProfile |
 |:--- | :--- |
 | **Related User Story** | US 03.01.01|
 | **Participating Actors** | User |
@@ -245,7 +245,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 12: ViewHabitHistory |
+| **Use Case 12** | ViewHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 04.01.01|
 | **Participating Actors** | User |
@@ -263,7 +263,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 13: ViewFilteredHabitHistory |
+| **Use Case 13** | ViewFilteredHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 04.02.01|
 | **Participating Actors** | User |
@@ -281,7 +281,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 14: ViewSearchedHabitHistory |
+| **Use Case 14** | ViewSearchedHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 04.03.01|
 | **Participating Actors** | User |
@@ -299,7 +299,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 15: ViewMappedHabitHistory |
+| **Use Case 15** | ViewMappedHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.02.01|
 | **Participating Actors** | User |
@@ -317,7 +317,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 16: ViewMappedFriendsHabitHistory |
+| **Use Case 16** | ViewMappedFriendsHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.03.01|
 | **Participating Actors** | User |
@@ -336,7 +336,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 17: ViewMapLocalHistory |
+| **Use Case 17** | ViewMapLocalHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.04.01|
 | **Participating Actors** | User |
@@ -354,7 +354,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 18: SearchForFriends |
+| **Use Case 18** | SearchForFriends |
 |:--- | :--- |
 | **Related User Story** | US 05.01.01|
 | **Participating Actors** | User |
@@ -376,7 +376,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 19: SendFollowRequest |
+| **Use Case 19** | SendFollowRequest |
 |:--- | :--- |
 | **Related User Story** | US 05.01.01|
 | **Participating Actors** | User |
@@ -397,7 +397,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 20: ApproveFollowRequest |
+| **Use Case 20** | ApproveFollowRequest |
 |:--- | :--- |
 | **Related User Story** | US 05.02.01|
 | **Participating Actors** | User |
@@ -419,7 +419,7 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** | 21: ViewFriendsHabitHistory |
+| **Use Case 21** | ViewFriendsHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 05.03.01|
 | **Participating Actors** | User |
