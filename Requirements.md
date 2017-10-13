@@ -151,7 +151,7 @@
 
 | **Use Case 7** | AddHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.01.01, US 02.03.01, US 02.07.01 |
+| **Related User Story** | US 02.01.01, US 02.03.01, US 02.07.01, US 06.01.01 |
 | **Participating Actors** | User, System Administrator |
 | **Goal** | User adds a HabitEvent |
 | **Trigger** | User chooses the AddHabitEvent option | 
@@ -205,7 +205,7 @@
 
 | **Use Case 9** | EditHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.05.01, US 02.02.01, US 02.03.01, US 02.07.01 |
+| **Related User Story** | US 02.05.01, US 02.02.01, US 02.03.01, US 02.07.01, US 06.01.01 |
 | **Participating Actors** | User, System Administrator |
 | **Goal** | User edits the details of a HabitEvent |
 | **Trigger** | User chooses the EditHabitEvent option |  
