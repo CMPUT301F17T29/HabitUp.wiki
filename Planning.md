@@ -1,3 +1,21 @@
+# Overall Breakdown:
+
+#### Project 3: Mon, 23 Oct
+We will be meeting on Mon, 16 Oct to complete Project 3.  Whatever we are unable to complete during co-working time will be split up and assigned as deliverables for a follow-up meeting on Fri, 20 Oct for finalization, with interim communication and coordination occurring over Slack.  As we have already conceptualized our app with an object-oriented approach, and clarified much of our design decisions and interactions during the work for Project 2, we believe this will be a smooth project segment.
+
+#### Project 4: Mon, 13 Nov
+We have identified a set of core functionalities and associated classes, methods, and views which will be essential for delivering a functional vertical slice for Project 4.  Starting construction on these after the delivery of Project 2 gives us 4 weeks of work to complete them.  We are also cognizant that most members have midterms during these four weeks.
+
+#### Project 5: Mon, 4 Dec
+From there, we have the additional functionality, intensive bugtesting, and polish which will take us to Project 5, an additional 3 weeks of work, but with Reading Week in that span.  Therefore, the majority of the work comes in for Project 4, giving us a little more leeway for Project 5, and also accounting for the possibility that we are unable to fully complete some planned tasks for Project 4, which gives us overflow capacity.
+
+#### Notes:
+As a team, we are committed to consistent, incremental work toward deadlines over last-minute crunch.  We understand that software delivery processes require a good amount of lead-time before shipping for bugtesting and polish.  We favor working iterative processes over bulk offline work and a project management style that emphasizes quantified targets and realistic, balanced workloads that target each member's strengths.  
+
+For consistency of coding conventions, UI design, and common knowledge, we plan to begin work for Project 4 with a paired-programming approach.  By working initially in pairs and in person, our team will stimulate discussion and conscientiousness in our programming, learn each others' styles better and agree on a common style, and promote better communication and team cohesion.  This comes at an initial cost of efficiency, as scheduling and pace of work will be slower initially due to this approach; however, we believe that this will save much more valuable time later on down the road by avoiding potential conflicts, misunderstandings, or code convention clashes.
+
+By the time we are working on Project 5, we should be well into the workflow and pace of our project, and be well meshed as a team, able to work on individual portions of the project while maintaining team style and vision.  
+
 ## Milestone 4: Mon, 13 Nov
 
 ### Habit Activities: _Assigned @someone_
