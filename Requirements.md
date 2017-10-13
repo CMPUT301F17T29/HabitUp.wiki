@@ -97,10 +97,9 @@
 | **Basic Flow** |Display User’s habit including how closely I am following its plan|
 | **Exceptions** ||
 
-|US 02.01.01 |  |
+| **Use Case** | 7: AddHabitEvent |
 |:--- | --- |
-| **Use Case Number** |7  |
-| **Use Case Name** | AddHabitEvent |
+| **Related User Story** | US 02.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User adds a HabitEvent |
 | **Trigger** | User choose the AddHabitEvent option | 
@@ -115,10 +114,9 @@
 |                |4.System displays success message|
 | **Exceptions** ||
 
-|US 02.04.01|  |
+| **Use Case** | 8: ViewHabitEvent |
 |:--- | --- |
-| **Use Case Number** |8  |
-| **Use Case Name** | ViewHabitEvent |
+| **Related User Story** | US 02.04.01|
 | **Participating Actors** | User |
 | **Goal** | User views the details of a HabitEvent |
 | **Trigger** | User choose the ViewHabitEvent option | 
@@ -129,10 +127,9 @@
 | **Exceptions** ||
 
 
-|US 02.05.01|  |
+| **Use Case** | 9: EditHabitEvent |
 |:--- | --- |
-| **Use Case Number** |9  |
-| **Use Case Name** | EditHabitEvent |
+| **Related User Story** | US 02.05.01|
 | **Participating Actors** | User |
 | **Goal** | User edits the details of a HabitEvent |
 | **Trigger** |User choose the EditHabitEvent option| 
@@ -145,10 +142,9 @@
 |                |  4.System displays success message|
 | **Exceptions** |  |
 
-|US 03.01.01|  |
+| **Use Case** | 11: AddProfile |
 |:--- | --- |
-| **Use Case Number** |11  |
-| **Use Case Name** | AddProfile |
+| **Related User Story** | US 03.01.01|
 | **Participating Actors** | User |
 | **Goal** | User defines their Profile |
 | **Trigger** | User chooses the AddProfile option| 
@@ -160,10 +156,9 @@
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
 
-|US 04.01.01|  |
+| **Use Case** | 12: ViewHabitHistory |
 |:--- | --- |
-| **Use Case Number** |12  |
-| **Use Case Name** | ViewHabitHistory |
+| **Related User Story** | US 04.01.01|
 | **Participating Actors** | User |
 | **Goal** | User views their Habit history |
 | **Trigger** | User chooses the ViewHabitHistory option| 
@@ -172,10 +167,9 @@
 | **Basic Flow** | System displays the list of habit history|
 | **Exceptions** |  |
 
-|US 04.02.01|  |
+| **Use Case** | 13: ViewFilteredHabitHistory |
 |:--- | --- |
-| **Use Case Number** |13  |
-| **Use Case Name** | ViewFilteredHabitHistory |
+| **Related User Story** | US 04.02.01|
 | **Participating Actors** | User |
 | **Goal** | User views a Habit history filtered by Habit |
 | **Trigger** | User chooses the ViewFilteredHabitHistory option| 
@@ -185,10 +179,9 @@
 | **Exceptions** |  |
 
 
-|US 04.03.01|  |
+| **Use Case** | 14: ViewSearchedHabitHistory |
 |:--- | --- |
-| **Use Case Number** |14  |
-| **Use Case Name** | ViewSearchedHabitHistory |
+| **Related User Story** | US 04.03.01|
 | **Participating Actors** | User |
 | **Goal** | User views a filtered Habit history based on a string to search in Habit event comments |
 | **Trigger** | User choose the ViewSearchedHabitHistory option| 
@@ -197,10 +190,9 @@
 | **Basic Flow** | System displays the list of habit event filtered by comments|
 | **Exceptions** |  |
 
-|US 06.02.01|  |
+| **Use Case** | 15: ViewMappedHabitHistory |
 |:--- | --- |
-| **Use Case Number** |15  |
-| **Use Case Name** | ViewMappedHabitHistory |
+| **Related User Story** | US 06.02.01|
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Habit history mapped onto it |
 | **Trigger** | User choose the ViewMappedHabitHistory option| 
@@ -209,10 +201,9 @@
 | **Basic Flow** | System displays a map with the list of habit history from filtered habit history list.|
 | **Exceptions** |  |
 
-|US 06.03.01|  |
+| **Use Case** | 16: ViewMappedFriendsHabitHistory |
 |:--- | --- |
-| **Use Case Number** |16  |
-| **Use Case Name** | ViewMappedFriendsHabitHistory |
+| **Related User Story** | US 06.03.01|
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Friends’ Habit history mapped onto it |
 | **Trigger** | User choose the ViewMappedFriendsHabitHistory option| 
@@ -222,10 +213,9 @@
 | **Basic Flow** | System displays a map with their friends’ list of habit history from habit history list.|
 | **Exceptions** |  |
 
-|US 06.04.01|  |
+| **Use Case** | 17: ViewMapLocalHistory |
 |:--- | --- |
-| **Use Case Number** |17  |
-| **Use Case Name** | ViewMapLocalHistory |
+| **Related User Story** | US 06.04.01|
 | **Participating Actors** | User |
 | **Goal** | User views a map with all the Habit history from the User and their Friends mapped onto it within 5km of my current location |
 | **Trigger** | User choose the ViewMapLocalHistory option| 
@@ -234,10 +224,9 @@
 | **Basic Flow** | System displays a map with himself and their friends’ list of habit history from habit history list.|
 | **Exceptions** |  |
 
-|US 05.01.01|  |
+| **Use Case** | 18: SearchForFriends |
 |:--- | --- |
-| **Use Case Number** |18  |
-| **Use Case Name** | SearchForFriends |
+| **Related User Story** | US 05.01.01|
 | **Participating Actors** | User |
 | **Goal** | User searches for friends to follow |
 | **Trigger** | User choose the SearchForFriends option| 
@@ -250,10 +239,9 @@
 |                | 4. System displays the search results|
 | **Exceptions** |  |
 
-|US 05.01.01|  |
+| **Use Case** | 19: SendFollowRequest |
 |:--- | --- |
-| **Use Case Number** |19  |
-| **Use Case Name** | SendFollowRequest |
+| **Related User Story** | US 05.01.01|
 | **Participating Actors** | User |
 | **Goal** | User sends a follow request to another User |
 | **Trigger** | User choose the SendFollowRequest option| 
@@ -265,10 +253,9 @@
 |                | 4. Waiting for that User decision|
 | **Exceptions** |  |
 
-|US 05.02.01|  |
+| **Use Case** | 20: ApproveFollowRequest |
 |:--- | --- |
-| **Use Case Number** |20  |
-| **Use Case Name** | ApproveFollowRequest |
+| **Related User Story** | US 05.02.01|
 | **Participating Actors** | User |
 | **Goal** | User approves a follow request from another User |
 | **Trigger** | User choose the ApproveFollowRequest option| 
@@ -281,10 +268,9 @@
 |                | 4. System display success message|
 | **Exceptions** |  |
 
-|US 05.03.01|  |
+| **Use Case** | 21: ViewFriendsHabitHistory |
 |:--- | --- |
-| **Use Case Number** |21  |
-| **Use Case Name** | ViewFriendsHabitHistory |
+| **Related User Story** | US 05.03.01|
 | **Participating Actors** | User |
 | **Goal** | User views a Habit history list from the Friends they are following |
 | **Trigger** | User choose the ViewFriendsHabitHistory option| 
