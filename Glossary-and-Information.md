@@ -6,6 +6,9 @@ HabitUp is an Open Source software made available through the GNU General Public
 
 * **Habit**: a Habit is defined as a category of planned actions which can be undertaken by the user on defined days of the week; examples include "Go to the gym on Mon Wed Fri" or "review class readings every Tue".  A Habit necessarily also represents the forecasting of actions to be taken on those days, but those actions are not considered completed until a HabitEvent is created for them.
 * **HabitEvent**: a HabitEvent describes a specific instance of the Habit on a specific date, where a HabitEvent exists only for actions completed, not projected.  For example, there could be a HabitEvent for Mon, 9 Oct 2017 corresponding to the habit "Go to the gym on Mon Wed Fri".  HabitEvents can contain additional data, such as a photo or comments.
+* **Level**: the Level of a User is a quantified indicator of their overall progress, with higher levels representing higher Habit fulfillment and engagement with the app.  Like an RPG system, Users begin at Level 1 and gain levels as they fulfill more Habits.  Levels confer additional perks, such as increased Attributes.
+* **EXP**: EXP, or Experience, is the reward gained by completing planned Habits.  Each Level has a target EXP, which, once met, advances the User to the next Level.  
+* **Attribute**: an Attribute is a quantified field of a User which corresponds to their profile's RPG stats.  They are the gamified incentives for the User to continue to fulfill their Habit patterns without missing any planned occurrences.
 
 ## Information
 
