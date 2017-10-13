@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Planning]]
 * [[User Stories]]
-* [[Requirements]]
+* [[Use Cases]]
 * [[Interface]]
 * [[Storyboard]]
 * [[Glossary and Information]]
