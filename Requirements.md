@@ -1,7 +1,6 @@
-|US 01.01.01|  |
+| **Use Case** |1: AddNewHabit |
 |:--- | --- |
-| **Use Case Number** |1  |
-| **Use Case Name** | AddNewHabit |
+| **Related User Story** | US 01.01.01|
 | **Participating Actors** | User |
 | **Goal** | User adds a new type of habit |
 | **Trigger** | User chooses the New Habit option| 
@@ -30,10 +29,9 @@
 |                |System prompts user for mandatory days of the week
 
 
-|US 01.03.01 |  |
+| **Use Case** |2: ViewHabit |
 |:--- | --- |
-| **Use Case Number** |2  |
-| **Use Case Name** | ViewHabit |
+| **Related User Story** | US 01.03.01 | 
 | **Participating Actors** | User |
 | **Goal** | User views Habit details |
 | **Trigger** | User chooses the View Habit option| 
@@ -43,10 +41,9 @@
 | **Basic Flow** | Displays habit info |
 | **Exceptions** |  |
 
-|US 01.04.01| |
+| **Use Case** |3: EditHabit |
 |:--- | --- |
-| **Use Case Number** |3  |
-| **Use Case Name** | EditHabit |
+| **Related User Story** | US 01.04.01|
 | **Participating Actors** | User |
 | **Goal** | User edit a habit |
 | **Trigger** | User choose the EditHabit option| 
@@ -60,11 +57,9 @@
 | **Exceptions** | 1.Edit habit name to the name has existed
 |                | 1.1 System display an error
 
-
-|US 01.05.01|  |
+| **Use Case** | 4: DeleteHabit |
 |:--- | --- |
-| **Use Case Number** |4  |
-| **Use Case Name** | DeleteHabit |
+| **Related User Story** | US 01.05.01|
 | **Participating Actors** | User |
 | **Goal** | The selected Habit is deleted |
 | **Trigger** |User chooses the delete option| 
@@ -80,10 +75,9 @@
 | **Exceptions** |1.User cancels the deletion|
 |                |2.System returns to the previous screen|
 
-|US 01.07.01 |  |
+| **Use Case** | 5: ViewTodaysHabits |
 |:--- | --- |
-| **Use Case Number** |5  |
-| **Use Case Name** | ViewTodaysHabits |
+| **Related User Story** | US 01.07.01 |
 | **Participating Actors** | User |
 | **Goal** | User views habits that they have to do for today |
 | **Trigger** | User chooses the ViewTodaysHabits option | 
@@ -92,10 +86,9 @@
 | **Basic Flow** |Display today habit event|
 | **Exceptions** ||
 
-|US 01.08.01|  |
+| **Use Case** | 6: ViewHabitOverview |
 |:--- | --- |
-| **Use Case Number** |6  |
-| **Use Case Name** | ViewHabitOverview |
+| **Related User Story** | US 01.08.01|
 | **Participating Actors** | User |
 | **Goal** | User views a graphical and statistical habit status indicator |
 | **Trigger** | User choose the ViewHabitOverview option | 
