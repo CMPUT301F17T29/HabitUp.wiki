@@ -2,7 +2,7 @@
 
 A habit-tracking app for Android that links your task completions to an RPG-like character profile.  Gain XP multipliers for unbroken chains of successfully met targets!
 
-## Team Members
+## Team CMPUT301F17T29
 
 | Name          | CCID     | Github ID    |
 | ------------- | -------- | ------------ |
