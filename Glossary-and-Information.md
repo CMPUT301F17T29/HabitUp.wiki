@@ -20,7 +20,7 @@ HabitUp is an Open Source software made available through the GNU General Public
 
 ## Glossary
 
-* **User**: a User refers to a human end-user of the application, who invoke methods and interactions on the application.
+* **User**: a User refers to a human end-user of the application, who invoke methods and interactions on the application (adapted from Wikipedia definition of [End User](https://en.wikipedia.org/wiki/User_(computing)#End_user)
 * **User Account**: a User Account is the system's way of storing and interacting with Users.  A User Account has Levels, Attributes, associated Habits, and logged HabitEvents.  As Users and User Accounts are very closely linked concepts, the documentation will sometimes refer to both with the umbrella term of User.  However, semantically, the User is the external agent invoking methods and interactions and the User Account is a system implementation which represents the User.
 * **User Profile**: the User Profile refers to the information about the UserAccount, often in the context of a UI view.  For example, the home view displays the User's photo, real name, current level, and Attribute statistics: this is their User Profile.
 * **Friend**: a User Account that is not the User's which the User follows.  Friendships are not automatically reciprocated; User A can be a Friend of User B but not vice versa.
