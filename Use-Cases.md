@@ -1,6 +1,6 @@
 **Table of Contents**
 * [ViewFriendsHabitHistory](Use-Cases#viewfriendshabithistory)
-* [[ViewFriendsHabitHistory|#ViewFriendsHabitHistory]]
+
 
 #### AddNewHabit
 | **Use Case 1** | AddNewHabit |
@@ -39,6 +39,7 @@
 | **Open Issues** |  |
 
 
+#### ViewHabit
 | **Use Case 2** | ViewHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.03.01 | 
@@ -57,6 +58,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### EditHabit
 | **Use Case 3** | EditHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.04.01, US 01.06.01 |
@@ -93,6 +96,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### DeleteHabit
 | **Use Case 4** | DeleteHabit |
 |:--- | :--- |
 | **Related User Story** | US 01.05.01|
@@ -120,6 +125,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewTodaysHabits
 | **Use Case 5** | ViewTodaysHabits |
 |:--- | :--- |
 | **Related User Story** | US 01.07.01 |
@@ -139,6 +146,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewHabitOverview
 | **Use Case 6** | ViewHabitOverview |
 |:--- | :--- |
 | **Related User Story** | US 01.08.01|
@@ -157,6 +166,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### AddHabitEvent
 | **Use Case 7** | AddHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.01.01, US 02.03.01, US 02.07.01, US 06.01.01, US 07.01.01 |
@@ -192,6 +203,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewHabitEvent
 | **Use Case 8** | ViewHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.04.01 |
@@ -211,6 +224,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### EditHabitEvent
 | **Use Case 9** | EditHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.05.01, US 02.02.01, US 02.03.01, US 02.07.01, US 06.01.01, US 07.01.01 |
@@ -247,6 +262,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### DeleteHabitEvent
 | **Use Case 10** | DeleteHabitEvent |
 |:--- | :--- |
 | **Related User Story** | US 02.06.01, US 07.01.01 |
@@ -271,6 +288,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### AddUserAccount
 | **Use Case 11** | AddUserAccount |
 |:--- | :--- |
 | **Related User Story** | US 03.01.01 |
@@ -301,6 +320,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewHabitHistory
 | **Use Case 12** | ViewHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 04.01.01 |
@@ -319,6 +340,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewFilteredHabitHistory
 | **Use Case 13** | ViewFilteredHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 04.02.01 |
@@ -337,6 +360,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewSearchedHabitHistory
 | **Use Case 14** | ViewSearchedHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 04.03.01 |
@@ -355,6 +380,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewMappedHabitHistory
 | **Use Case 15** | ViewMappedHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.02.01 |
@@ -374,6 +401,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewMappedFriendsHabitHistory
 | **Use Case 16** | ViewMappedFriendsHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.03.01 |
@@ -393,6 +422,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ViewMappedLocalHistory
 | **Use Case 17** | ViewMappedLocalHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.04.01 |
@@ -413,6 +444,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### SearchForFriends
 | **Use Case 18** | SearchForFriends |
 |:--- | :--- |
 | **Related User Story** | US 05.01.01 |
@@ -436,6 +469,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### SendFollowRequest
 | **Use Case 19** | SendFollowRequest |
 |:--- | :--- |
 | **Related User Story** | US 05.01.01 |
@@ -457,6 +492,8 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+
+#### ApproveFollowRequest
 | **Use Case 20** | ApproveFollowRequest |
 |:--- | :--- |
 | **Related User Story** | US 05.02.01 |
@@ -479,6 +516,7 @@
 | **Related Artifacts** |  |
 | **Notes** |  |
 | **Open Issues** |  |
+
 
 #### ViewFriendsHabitHistory
 | **Use Case 21** | ViewFriendsHabitHistory |
