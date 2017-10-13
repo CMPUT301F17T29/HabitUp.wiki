@@ -4,7 +4,8 @@ HabitUp is an Open Source software made available through the GNU General Public
 
 ## Glossary
 
-Application-domain terminology defined here.
+* **Habit**: a Habit is defined as a category of planned actions which can be undertaken by the user on defined days of the week; examples include "Go to the gym on Mon Wed Fri" or "review class readings every Tue".  A Habit necessarily also represents the forecasting of actions to be taken on those days, but those actions are not considered completed until a HabitEvent is created for them.
+* **HabitEvent**: a HabitEvent describes a specific instance of the Habit on a specific date, where a HabitEvent exists only for actions completed, not projected.  For example, there could be a HabitEvent for Mon, 9 Oct 2017 corresponding to the habit "Go to the gym on Mon Wed Fri".  HabitEvents can contain additional data, such as a photo or comments.
 
 ## Information
 
