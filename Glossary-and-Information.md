@@ -1,6 +1,22 @@
 ## License
 
-HabitUp is an Open Source software made available through the GNU General Public License Version 3 (GNU GPLv3).  For more information on this license and its permissions and restrictions, please see the full text of the license [here](https://choosealicense.com/licenses/gpl-3.0/).
+HabitUp is an Open Source software made available through the GNU General Public License Version 3 (GNU GPLv3).  
+
+>    HabitUp: level up for good, consistent habit completion!
+>    Copyright (C) 2017  Luis Alido, Shari Barboza, Jeff Cho, Ty Heise, Shuyang Li
+
+>    This program is free software: you can redistribute it and/or modify
+>    it under the terms of the GNU General Public License as published by
+>    the Free Software Foundation, either version 3 of the License, or
+>    (at your option) any later version.
+
+>    This program is distributed in the hope that it will be useful,
+>    but WITHOUT ANY WARRANTY; without even the implied warranty of
+>    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+>    GNU General Public License for more details.
+
+>    You should have received a copy of the GNU General Public License
+>    along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 ## Glossary
 
