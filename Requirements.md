@@ -263,21 +263,21 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case 11** | AddUserProfile |
+| **Use Case 11** | AddUserAccount |
 |:--- | :--- |
 | **Related User Story** | US 03.01.01 |
 | **Participating Actors** | User |
-| **Goal** | User defines their UserProfile |
-| **Trigger** | User chooses the AddUserProfile option| 
+| **Goal** | User defines their UserAccount |
+| **Trigger** | User chooses the AddUserAccount option| 
 | **Precondition** |  |
-| **Postcondition** | On success, the new UserProfile is created |
+| **Postcondition** | On success, the new UserAccount is created |
 | **Basic Flow** | 1. System prompts User to enter a username
 |                | 2. User enters a username
 |                | 3. System prompts User to enter their real name
 |                | 4. User enters their real name
 |                | 5. System prompts User to attach a profile photo
 |                | 6. User optionally attaches a profile photo
-|                | 7. System creates UserProfile
+|                | 7. System creates UserAccount
 |                | 8. System displays success message |
 | **Exceptions** | 5. Photo is corrupt or cannot be attached |
 |                |    * System displays an error message and prompts the User to select another photo |
@@ -372,7 +372,7 @@
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Friends’ Habit history mapped onto it |
 | **Trigger** | User choose the ViewMappedFriendsHabitHistory option| 
-| **Precondition** | User must be online to access other UserProfiles' data |
+| **Precondition** | User must be online to access other UserAccounts' data |
 | **Postcondition** | On success, System displays a map with their Friends' Habit history mapped onto it |
 | **Basic Flow** | 1. System displays a map with their friends’ HabitEvents mapped onto it. |
 | **Exceptions** | 1. User has no Friends |
@@ -392,7 +392,7 @@
 | **Goal** | User views a map of a 5 km radius from their current location with their own Habit history and their Friends' Habit history mapped onto it |
 | **Trigger** | User choose the ViewMapLocalHistory option| 
 | **Precondition** | 1. User's current location data can be retrieved |
-|                  | 2. User must be online to access other UserProfiles' data. |
+|                  | 2. User must be online to access other UserAccounts' data. |
 | **Postcondition** | On success, System displays a map of a 5 km radius from User's current location with their own Habit history and their Friends' Habit history mapped onto it |
 | **Basic Flow** | 1. System displays a map with User's and Friends' HabitEvents which have a location tag within 5 km of the User's current location mapped onto it |
 | **Exceptions** | 1. No HabitEvents with location data exist for the User and their Friends |
@@ -412,11 +412,11 @@
 | **Goal** | User finds a list of potential Friends to follow |
 | **Trigger** | User chooses the SearchForFriends option |
 | **Precondition** | 1. User knows who they want to search for, either by username or real name |
-|                  | 2. User must be online to access other UserProfiles' data |
+|                  | 2. User must be online to access other UserAccounts' data |
 | **Postcondition** | On success, a list of matches for the search is displayed. |
 | **Basic Flow** | 1. System prompts the User to enter a search string to find other Users
 |                | 2. User enters a search string - username or real name
-|                | 3. System searches for matches in UserProfiles in both usernames and real names
+|                | 3. System searches for matches in UserAccounts in both usernames and real names
 |                | 4. System displays the search results |
 | **Exceptions** | If any Constraints are violated, System displays an error message and prompts the User to correct their inputs before proceeding |
 | **Qualities** | System is responsive and reactive. |
@@ -434,10 +434,10 @@
 | **Participating Actors** | User |
 | **Goal** | User sends a follow request to another User |
 | **Trigger** | User choose the SendFollowRequest option| 
-| **Precondition** | 1. User knows to which UserProfile they want to send follow request |
-|                  | 2. User must be online to access other UserProfiles' data |
+| **Precondition** | 1. User knows to which UserAccount they want to send follow request |
+|                  | 2. User must be online to access other UserAccounts' data |
 | **Postcondition** | On success, System displays success message that the follow request was sent |
-| **Basic Flow** | 1. User selects the UserProfile they wish to follow
+| **Basic Flow** | 1. User selects the UserAccount they wish to follow
 |                | 2. System registers the follow request
 |                | 3. System displays success message |
 | **Exceptions** |  |
@@ -453,14 +453,14 @@
 |:--- | :--- |
 | **Related User Story** | US 05.02.01 |
 | **Participating Actors** | User |
-| **Goal** | User approves a follow request from another UserProfile |
+| **Goal** | User approves a follow request from another UserAccount |
 | **Trigger** | User chooses the ApproveFollowRequest option | 
-| **Precondition** | 1. Another UserProfile has sent a follow request to the User |
-|                  | 2. User must be online to access other UserProfiles' data |
+| **Precondition** | 1. Another UserAccount has sent a follow request to the User |
+|                  | 2. User must be online to access other UserAccounts' data |
 | **Postcondition** | System displays success message |
 | **Basic Flow** | 1. System prompts User to approve a follow request
 |                | 2. User approves the request
-|                | 3. System adds the User to the requesting UserProfile's Friend list
+|                | 3. System adds the User to the requesting UserAccount's Friend list
 |                | 4. System displays success message |
 | **Exceptions** | 2. User denies the request |
 |                |    * System deletes the follow request |
@@ -478,7 +478,7 @@
 | **Participating Actors** | User |
 | **Goal** | User views the Habit history of all of the Friends they are following |
 | **Trigger** | User choose the ViewFriendsHabitHistory option | 
-| **Precondition** | User must be online to access other UserProfiles' data |
+| **Precondition** | User must be online to access other UserAccounts' data |
 | **Postcondition** | System displays Habit statistics of all Friends |
 | **Basic Flow** | 1. System displays Habit statistics of Friends ordered by username, with the Habits of each Friend ordered by Habit name
 | **Exceptions** | 1. User has no Friends |
