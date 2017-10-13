@@ -3,7 +3,7 @@
 | **Related User Story** | US 01.01.01, US 01.02.01, US 01.06.01 |
 | **Participating Actors** | User |
 | **Goal** | User adds a new type of Habit |
-| **Trigger** | User chooses the New Habit option | 
+| **Trigger** | User chooses the Add New Habit option | 
 | **Precondition** | 1. User knows the name of the Habit, reason for the Habit, a date to start, and what days of the week it should occur |
 |                  | 2. User must be online |
 | **Postcondition** | On success, new Habit is stored and a success message is displayed |
@@ -120,7 +120,7 @@
 | **Related User Story** | US 01.07.01 |
 | **Participating Actors** | User |
 | **Goal** | User views Habits that they have to do for today |
-| **Trigger** | User chooses the ViewTodaysHabits option | 
+| **Trigger** | User chooses the View Today's Habits option | 
 | **Precondition** | Habit(s) is/are set for a day of the week that corresponds to today |
 | **Postcondition** | On success, User views the Habit list for today |
 | **Basic Flow** | 1. System displays Habits |
@@ -139,7 +139,7 @@
 | **Related User Story** | US 01.08.01|
 | **Participating Actors** | User |
 | **Goal** | User views a graphical and statistical Habit status indicator |
-| **Trigger** | User choose the ViewHabitOverview option | 
+| **Trigger** | User choose the View Habit Overview option | 
 | **Precondition** | User has Habits |
 | **Postcondition** | On success, User views the stats of their Habits |
 | **Basic Flow** | 1. System displays User Habit statistics |
@@ -157,7 +157,7 @@
 | **Related User Story** | US 02.01.01, US 02.03.01, US 02.07.01, US 06.01.01, US 07.01.01 |
 | **Participating Actors** | User, System Administrator |
 | **Goal** | User adds a HabitEvent |
-| **Trigger** | User chooses the AddHabitEvent option | 
+| **Trigger** | User chooses the Add HabitEvent option | 
 | **Precondition** | User knows the Habit for which they want to add a HabitEvent |
 | **Postcondition** | On success, new HabitEvent is stored and a success message is displayed |
 | **Basic Flow** | 1. System prompts the User to select the corresponding Habit for the HabitEvent |
@@ -192,7 +192,7 @@
 | **Related User Story** | US 02.04.01 |
 | **Participating Actors** | User |
 | **Goal** | User views the details of a HabitEvent |
-| **Trigger** | User choose the ViewHabitEvent option | 
+| **Trigger** | User choose the View HabitEvent option | 
 | **Precondition** | 1. User knows which HabitEvent they want to view |
 |                  | 2. The HabitEvent exists |
 | **Postcondition** | On success, User views the details of the HabitEvent |
@@ -211,7 +211,7 @@
 | **Related User Story** | US 02.05.01, US 02.02.01, US 02.03.01, US 02.07.01, US 06.01.01, US 07.01.01 |
 | **Participating Actors** | User, System Administrator |
 | **Goal** | User edits the details of a HabitEvent |
-| **Trigger** | User chooses the EditHabitEvent option |  
+| **Trigger** | User chooses the Edit HabitEvent option |  
 | **Precondition** | 1. User knows which HabitEvent they want to edit |
 |                  | 2. The HabitEvent exists |
 | **Postcondition** | On success, the HabitEvent is updated and a success message is displayed |
@@ -247,7 +247,7 @@
 | **Related User Story** | US 02.06.01, US 07.01.01 |
 | **Participating Actors** | User |
 | **Goal** | The selected HabitEvent is deleted |
-| **Trigger** | User chooses the Delete Habit Event option |
+| **Trigger** | User chooses the Delete HabitEvent option |
 | **Precondition** | 1. User knows which HabitEvent they want to delete |
 |                  | 2. The HabitEvent exists |
 | **Postcondition** |On success: 
@@ -271,7 +271,7 @@
 | **Related User Story** | US 03.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User defines their UserAccount |
-| **Trigger** | User chooses the AddUserAccount option| 
+| **Trigger** | User chooses the Add UserAccount option| 
 | **Precondition** | User must be online. |
 | **Postcondition** | On success, the new UserAccount is created |
 | **Basic Flow** | 1. System prompts User to enter a username
@@ -301,7 +301,7 @@
 | **Related User Story** | US 04.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User views their Habit history |
-| **Trigger** | User chooses the ViewHabitHistory option| 
+| **Trigger** | User chooses the View Habit History option| 
 | **Precondition** |  |
 | **Postcondition** | On success, System displays a reverse chronological order of the Habit history |
 | **Basic Flow** | 1. System displays the list of HabitEvents in reverse chronological order; or if no HabitEvents exist for the User, a message stating that they have no history |
@@ -319,7 +319,7 @@
 | **Related User Story** | US 04.02.01 |
 | **Participating Actors** | User |
 | **Goal** | User views their Habit history filtered by Habit |
-| **Trigger** | User chooses the ViewFilteredHabitHistory option | 
+| **Trigger** | User applies a filter to the Habit History | 
 | **Precondition** | User knows the Habit by which to filter their Habit History |
 | **Postcondition** | On success, System displays a reverse chronological order of the Habit history, filtered to only include the Habit by which the User filtered |
 | **Basic Flow** | 1. System displays the list of HabitEvents in reverse chronological order filtered by chosen Habit; or if no HabitEvents exist in that Habit for the User, a message stating that they have no history for that Habit |
@@ -337,7 +337,7 @@
 | **Related User Story** | US 04.03.01 |
 | **Participating Actors** | User |
 | **Goal** | User views a filtered Habit history based on a string to search in HabitEvent comments |
-| **Trigger** | User chooses the ViewSearchedHabitHistory option | 
+| **Trigger** | User applies a Searched to the Habit History | 
 | **Precondition** | User knows which string they want to search in HabitEvent comments.|
 | **Postcondition** | On success, System displays a reverse chronological order list of HabitEvent which contain the specified string in its comment |
 | **Basic Flow** | 1. System displays the list of HabitEvents in reverse chronological order filtered by matched search string in comment; or if no HabitEvents exist with that search string in the comment for the User, a message stating that no HabitEvents were found |
@@ -355,7 +355,7 @@
 | **Related User Story** | US 06.02.01 |
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Habit history mapped onto it |
-| **Trigger** | User choose the ViewMappedHabitHistory option | 
+| **Trigger** | User choose the View Mapped Habit History option | 
 | **Precondition** |  |
 | **Postcondition** | On success, System displays a map with the User's HabitEvents' locations mapped onto it |
 | **Basic Flow** | 1. System displays a map with HabitEvent location information mapped onto it. |
@@ -374,7 +374,7 @@
 | **Related User Story** | US 06.03.01 |
 | **Participating Actors** | User |
 | **Goal** | User views a map with their Friends’ Habit history mapped onto it |
-| **Trigger** | User choose the ViewMappedFriendsHabitHistory option| 
+| **Trigger** | User choose the View Mapped Friends' Habit History option| 
 | **Precondition** | User must be online to access other UserAccounts' data |
 | **Postcondition** | On success, System displays a map with their Friends' Habit history mapped onto it |
 | **Basic Flow** | 1. System displays a map with their friends’ HabitEvents mapped onto it. |
@@ -393,7 +393,7 @@
 | **Related User Story** | US 06.04.01 |
 | **Participating Actors** | User |
 | **Goal** | User views a map of a 5 km radius from their current location with their own Habit history and their Friends' Habit history mapped onto it |
-| **Trigger** | User choose the ViewMapLocalHistory option| 
+| **Trigger** | User choose the View Mapped Local History option| 
 | **Precondition** | 1. User's current location data can be retrieved |
 |                  | 2. User must be online to access other UserAccounts' data. |
 | **Postcondition** | On success, System displays a map of a 5 km radius from User's current location with their own Habit history and their Friends' Habit history mapped onto it |
@@ -413,7 +413,7 @@
 | **Related User Story** | US 05.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User finds a list of potential Friends to follow |
-| **Trigger** | User chooses the SearchForFriends option |
+| **Trigger** | User chooses the Search For Friends option |
 | **Precondition** | 1. User knows who they want to search for, either by username or real name |
 |                  | 2. User must be online to access other UserAccounts' data |
 | **Postcondition** | On success, a list of matches for the search is displayed. |
@@ -436,7 +436,7 @@
 | **Related User Story** | US 05.01.01 |
 | **Participating Actors** | User |
 | **Goal** | User sends a follow request to another User |
-| **Trigger** | User choose the SendFollowRequest option| 
+| **Trigger** | User sends a Follow Request after searching for friends | 
 | **Precondition** | 1. User knows to which UserAccount they want to send follow request |
 |                  | 2. User must be online to access other UserAccounts' data |
 | **Postcondition** | On success, System displays success message that the follow request was sent |
@@ -447,7 +447,7 @@
 | **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
 | **Constraints** |  |
 | **Includes** |  |
-| **Extends** |  |
+| **Extends** | SearchForFriends |
 | **Related Artifacts** |  |
 | **Notes** |  |
 | **Open Issues** |  |
@@ -457,7 +457,7 @@
 | **Related User Story** | US 05.02.01 |
 | **Participating Actors** | User |
 | **Goal** | User approves a follow request from another UserAccount |
-| **Trigger** | User chooses the ApproveFollowRequest option | 
+| **Trigger** | User chooses the Approve Follow Request option | 
 | **Precondition** | 1. Another UserAccount has sent a follow request to the User |
 |                  | 2. User must be online to access other UserAccounts' data |
 | **Postcondition** | System displays success message |
@@ -470,7 +470,7 @@
 | **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
-| **Extends** |  |
+| **Extends** | SendFollowRequest |
 | **Related Artifacts** |  |
 | **Notes** |  |
 | **Open Issues** |  |
@@ -480,7 +480,7 @@
 | **Related User Story** | US 05.03.01 |
 | **Participating Actors** | User |
 | **Goal** | User views the Habit history of all of the Friends they are following |
-| **Trigger** | User choose the ViewFriendsHabitHistory option | 
+| **Trigger** | User choose the View Friends' Habit History option | 
 | **Precondition** | User must be online to access other UserAccounts' data |
 | **Postcondition** | System displays Habit statistics of all Friends |
 | **Basic Flow** | 1. System displays Habit statistics of Friends ordered by username, with the Habits of each Friend ordered by Habit name
