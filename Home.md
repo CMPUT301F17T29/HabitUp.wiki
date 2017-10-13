@@ -19,4 +19,4 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 * [[User Interface Mockup|Interface]]
 * [[Storyboard Mockup|Storyboard]]
 * [[Project Planning|Planning]]
-* [[Glossary and Information|Information]]
+* [[Glossary and Information|Glossary and Information]]
