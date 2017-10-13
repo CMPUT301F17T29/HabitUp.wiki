@@ -7,31 +7,31 @@
 | **Precondition** | User knows the name of the Habit, reason for the Habit, a date to start, and what days of the week it should occur |
 | **Postcondition** | On success, new Habit is stored and a success message is displayed |
 | **Basic Flow** | 1. The system prompts the User to enter a name for the Habit
-                   2. The User enters a name for the Habit
-                   3. The system prompts the User to enter a reason for the Habit
-                   4. The User enters a reason for the Habit
-                   5. The system prompts the User to enter a start date for the Habit
-                   6. The User selects a start date for their Habit from a calendar
-                   7. The system prompts the User to select the days of the week for the Habit to occur
-                   8. The User selects which days of the week the Habit should occur
-                   9. System stores habit information
-                   10. System displays success message |
+|                | 2. The User enters a name for the Habit
+|                | 3. The system prompts the User to enter a reason for the Habit
+|                | 4. The User enters a reason for the Habit
+|                | 5. The system prompts the User to enter a start date for the Habit
+|                | 6. The User selects a start date for their Habit from a calendar
+|                | 7. The system prompts the User to select the days of the week for the Habit to occur
+|                | 8. The User selects which days of the week the Habit should occur
+|                | 9. System stores habit information
+|                | 10. System displays success message |
 | **Exceptions** | 2.  Habit name already exists
-                       * System displays an error
-                       * System returns to step 1
-                   2.  Habit name is over 20 characters
-                       * System displays an error
-                       * System returns to step 1
-                   2.  Habit name not provided
-                       * System prompts user for mandatory habit name
-                   4.  Reason not provided
-                       * System prompts user for mandatory reason
-                   6.  Start date not provided
-                       * System prompts user for mandatory start date
-                   6.  Start date before today
-                       * System prompts user that start date must be at least today
-                   8.  Days of the week not provided
-                       * System prompts user for mandatory days of the week |
+|                |     * System displays an error
+|                |     * System returns to step 1
+|                | 2.  Habit name is over 20 characters
+|                |     * System displays an error
+|                |     * System returns to step 1
+|                | 2.  Habit name not provided
+|                |     * System prompts user for mandatory habit name
+|                | 4.  Reason not provided
+|                |     * System prompts user for mandatory reason
+|                | 6.  Start date not provided
+|                |     * System prompts user for mandatory start date
+|                | 6.  Start date before today
+|                |     * System prompts user that start date must be at least today
+|                | 8.  Days of the week not provided
+|                |     * System prompts user for mandatory days of the week |
 
 
 | **Use Case** |2: ViewHabit |
