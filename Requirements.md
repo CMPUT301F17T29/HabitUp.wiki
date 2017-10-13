@@ -32,6 +32,13 @@
 |                |     * System prompts user that start date must be at least today
 |                | 8.  Days of the week not provided
 |                |     * System prompts user for mandatory days of the week |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 
 | **Use Case** |2: ViewHabit |
@@ -45,6 +52,13 @@
 | **Postcondition** | On Success the user views the details of the Habit |
 | **Basic Flow** | Displays habit info |
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** |3: EditHabit |
 |:--- | --- |
@@ -61,6 +75,13 @@
 |                |System displays success message
 | **Exceptions** | 1.Edit habit name to the name has existed
 |                | 1.1 System display an error
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 4: DeleteHabit |
 |:--- | --- |
@@ -79,6 +100,13 @@
 |                |4.System displays success message|
 | **Exceptions** |1.User cancels the deletion|
 |                |2.System returns to the previous screen|
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 5: ViewTodaysHabits |
 |:--- | --- |
@@ -90,6 +118,13 @@
 | **Postcondition** |On success, User can view the today habit event|
 | **Basic Flow** |Display today habit event|
 | **Exceptions** ||
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 6: ViewHabitOverview |
 |:--- | --- |
@@ -101,6 +136,13 @@
 | **Postcondition** |On success, User can view the detail of habit|
 | **Basic Flow** |Display User’s habit including how closely I am following its plan|
 | **Exceptions** ||
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 7: AddHabitEvent |
 |:--- | --- |
@@ -118,6 +160,13 @@
 |                |3.System stores habit event information|
 |                |4.System displays success message|
 | **Exceptions** ||
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 8: ViewHabitEvent |
 |:--- | --- |
@@ -130,7 +179,13 @@
 | **Postcondition** |On success, user can view the detail of habit event|
 | **Basic Flow** |Display the detail of habit event they select |
 | **Exceptions** ||
-
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 9: EditHabitEvent |
 |:--- | --- |
@@ -146,6 +201,13 @@
 |                | 3.System stores habit event info |
 |                |  4.System displays success message|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 11: AddProfile |
 |:--- | --- |
@@ -160,6 +222,13 @@
 |                | 2. System stores their profile information
 |                | 3. System displays success message |
 | **Exceptions** | If username is not unique, system display a warning message |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 12: ViewHabitHistory |
 |:--- | --- |
@@ -171,6 +240,13 @@
 | **Postcondition** | On Success system displays a reverse chronological order of the habit history|
 | **Basic Flow** | System displays the list of habit history|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 13: ViewFilteredHabitHistory |
 |:--- | --- |
@@ -182,7 +258,13 @@
 | **Postcondition** | On success, system displays the list of habit history, filtered by habit type in reverse chronological order|
 | **Basic Flow** | System displays the list of habit history filtered by a particular type|
 | **Exceptions** |  |
-
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 14: ViewSearchedHabitHistory |
 |:--- | --- |
@@ -194,6 +276,13 @@
 | **Postcondition** | On success, system displays the list of habit event|
 | **Basic Flow** | System displays the list of habit event filtered by comments|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 15: ViewMappedHabitHistory |
 |:--- | --- |
@@ -205,6 +294,13 @@
 | **Postcondition** | On success, system displays a map with the user Habit history location mapped onto it|
 | **Basic Flow** | System displays a map with the list of habit history from filtered habit history list.|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 16: ViewMappedFriendsHabitHistory |
 |:--- | --- |
@@ -217,6 +313,13 @@
 | **Postcondition** | On success, system displays a map with their Friends Habit history mapped onto it|
 | **Basic Flow** | System displays a map with their friends’ list of habit history from habit history list.|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 17: ViewMapLocalHistory |
 |:--- | --- |
@@ -228,6 +331,13 @@
 | **Postcondition** | On success, system displays a map with the user and their friends location|
 | **Basic Flow** | System displays a map with himself and their friends’ list of habit history from habit history list.|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 18: SearchForFriends |
 |:--- | --- |
@@ -243,6 +353,13 @@
 |                | 3. System search this name in the profile list
 |                | 4. System displays the search results|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 19: SendFollowRequest |
 |:--- | --- |
@@ -257,6 +374,13 @@
 |                | 3. System send message to the other user
 |                | 4. Waiting for that User decision|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 20: ApproveFollowRequest |
 |:--- | --- |
@@ -272,6 +396,13 @@
 |                | 3. System stores the user's decision
 |                | 4. System display success message|
 | **Exceptions** |  |
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 | **Use Case** | 21: ViewFriendsHabitHistory |
 |:--- | --- |
@@ -285,4 +416,10 @@
 |                | 2. User chooses this option
 |                | 3. System displays all habit event of followers ordered by identifier |
 | **Exceptions** |  |
-
+| **Qualities** |  |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
