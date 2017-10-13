@@ -15,7 +15,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 
 ## Project Links
 
-* [[Requirements Specification (Use Cases)|Requirements]]
+* [[Requirements Specification (Use Cases)|Use Cases]]
 * [[User Interface Mockup|Interface]]
 * [[Storyboard Mockup|Storyboard]]
 * [[Project Planning|Planning]]
