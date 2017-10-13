@@ -4,7 +4,8 @@
 | **Participating Actors** | User |
 | **Goal** | User adds a new type of Habit |
 | **Trigger** | User chooses the New Habit option | 
-| **Precondition** | User knows the name of the Habit, reason for the Habit, a date to start, and what days of the week it should occur |
+| **Precondition** | 1. User knows the name of the Habit, reason for the Habit, a date to start, and what days of the week it should occur |
+|                  | 2. User must be online |
 | **Postcondition** | On success, new Habit is stored and a success message is displayed |
 | **Basic Flow** | 1. The system prompts the User to enter a name for the Habit
 |                | 2. The User enters a name for the Habit
@@ -17,7 +18,7 @@
 |                | 9. System stores habit information
 |                | 10. System displays success message |
 | **Exceptions** | If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding. |
-| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** | 2a. Habit name is required |
 |                 | 2b. Habit name must be unique |
 |                 | 2c. Habit name must not be more than 20 characters |
@@ -59,6 +60,7 @@
 | **Trigger** | User chooses the Edit Habit option | 
 | **Precondition** | 1. User knows which habit they want to edit |
 |                  | 2. The Habit exists |
+|                  | 3. User must be online |
 | **Postcondition** | On success, modified Habit is stored and a success message is displayed |
 | **Basic Flow** | 1. System displays Habit name
 |                | 2. User optionally modifies Habit name
@@ -71,7 +73,7 @@
 |                | 9. System stores habit info
 |                | 10. System displays success message
 | **Exceptions** | If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding. |
-| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** | 2a. Habit name is required |
 |                 | 2b. Habit name must be unique |
 |                 | 2c. Habit name must not be more than 20 characters |
@@ -94,6 +96,7 @@
 | **Trigger** | User chooses the Delete Habit option|  
 | **Precondition** | 1. User knows which Habit they want to delete |
 |                  | 2. The Habit exists |
+|                  | 3. User must be online |
 | **Postcondition** |On success: 
 |                   |   1. The Habit is deleted |
 |                   |   2. Any HabitEvents associated with the Habit are deleted |
@@ -104,7 +107,7 @@
 |                | 5. System displays success message |
 | **Exceptions** | 2. User cancels the deletion |
 |                |    * System returns to the previous screen |
-| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -151,7 +154,7 @@
 
 | **Use Case 7** | AddHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.01.01, US 02.03.01, US 02.07.01, US 06.01.01 |
+| **Related User Story** | US 02.01.01, US 02.03.01, US 02.07.01, US 06.01.01, US 07.01.01 |
 | **Participating Actors** | User, System Administrator |
 | **Goal** | User adds a HabitEvent |
 | **Trigger** | User chooses the AddHabitEvent option | 
@@ -205,7 +208,7 @@
 
 | **Use Case 9** | EditHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.05.01, US 02.02.01, US 02.03.01, US 02.07.01, US 06.01.01 |
+| **Related User Story** | US 02.05.01, US 02.02.01, US 02.03.01, US 02.07.01, US 06.01.01, US 07.01.01 |
 | **Participating Actors** | User, System Administrator |
 | **Goal** | User edits the details of a HabitEvent |
 | **Trigger** | User chooses the EditHabitEvent option |  
@@ -241,7 +244,7 @@
 
 | **Use Case 10** | DeleteHabitEvent |
 |:--- | :--- |
-| **Related User Story** | US 02.06.01 |
+| **Related User Story** | US 02.06.01, US 07.01.01 |
 | **Participating Actors** | User |
 | **Goal** | The selected HabitEvent is deleted |
 | **Trigger** | User chooses the Delete Habit Event option |
@@ -269,7 +272,7 @@
 | **Participating Actors** | User |
 | **Goal** | User defines their UserAccount |
 | **Trigger** | User chooses the AddUserAccount option| 
-| **Precondition** |  |
+| **Precondition** | User must be online. |
 | **Postcondition** | On success, the new UserAccount is created |
 | **Basic Flow** | 1. System prompts User to enter a username
 |                | 2. User enters a username
@@ -282,7 +285,7 @@
 | **Exceptions** | 5. Photo is corrupt or cannot be attached |
 |                |    * System displays an error message and prompts the User to select another photo |
 |                | If a Constraint is violated, System displays an error message and prompts the User to correct their inputs before proceeding |
-| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** | 2a. Username must be unique |
 |                 | 2b. Username must be no more than 15 characters |
 |                 | 2c. Username must begin with a character |
