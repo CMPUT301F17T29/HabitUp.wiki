@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Planning]]
-* [[User-Stories]]
+* [[User Stories]]
 * [[Requirements]]
 * [[Interface]]
 * [[Storyboard]]
