@@ -2,6 +2,23 @@
 1. [AddNewHabit](Use-Cases#addnewhabit)
 2. [ViewHabit](Use-Cases#viewhabit)
 3. [EditHabit](Use-Cases#edithabit)
+4. [DeleteHabit](Use-Cases#deletehabit)
+5. [ViewTodaysHabits](Use-Cases#viewtodayshabits)
+6. [ViewHabitOverview](Use-Cases#viewhabitoverview)
+7. [AddHabitEvent](Use-Cases#addhabitevent)
+8. [ViewHabitEvent](Use-Cases#viewhabitevent)
+9. [EditHabitEvent](Use-Cases#edithabitevent)
+10. [DeleteHabitEvent](Use-Cases#deletehabitevent)
+11. [AddUserAccount](Use-Cases#adduseraccount)
+12. [ViewHabitHistory](Use-Cases#viewhabithistory)
+13. [ViewFilteredHabitHistory](Use-Cases#viewfilteredhabithistory)
+14. [ViewSearchedHabitHistory](Use-Cases#viewsearchedhabithistory)
+15. [ViewMappedHabitHistory](Use-Cases#viewmappedhabithistory)
+16. [ViewMappedFriendsHabitHistory](Use-Cases#viewmappedfriendshabithistory)
+17. [ViewMappedLocalHabitHistory](Use-Cases#viewmappedlocalhabithistory)
+18. [SearchForFriends](Use-Cases#searchforfriends)
+19. [SendFollowRequest](Use-Cases#sendfollowrequest)
+20. [ApproveFollowRequest](Use-Cases#approvefollowrequest)
 21. [ViewFriendsHabitHistory](Use-Cases#viewfriendshabithistory)
 
 
@@ -426,8 +443,8 @@
 | **Open Issues** |  |
 
 
-#### ViewMappedLocalHistory
-| **Use Case 17** | ViewMappedLocalHistory |
+#### ViewMappedLocalHabitHistory
+| **Use Case 17** | ViewMappedLocalHabitHistory |
 |:--- | :--- |
 | **Related User Story** | US 06.04.01 |
 | **Participating Actors** | User |
