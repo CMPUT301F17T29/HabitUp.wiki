@@ -1,6 +1,6 @@
 | **Use Case 1** | AddNewHabit |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.02.01, US 01.06.01, |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.06.01 |
 | **Participating Actors** | User |
 | **Goal** | User adds a new type of Habit |
 | **Trigger** | User chooses the New Habit option | 
