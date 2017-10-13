@@ -1,8 +1,8 @@
 **Table of Contents**
-1. [AddNewHabit](Use-Cases#AddNewHabit)
-2. [ViewHabit](Use-Cases#ViewHabit)
-3. [EditHabit](Use-Cases#EditHabit)
-[ViewFriendsHabitHistory](Use-Cases#viewfriendshabithistory)
+1. [AddNewHabit](Use-Cases#addnewhabit)
+2. [ViewHabit](Use-Cases#viewhabit)
+3. [EditHabit](Use-Cases#edithabit)
+21. [ViewFriendsHabitHistory](Use-Cases#viewfriendshabithistory)
 
 
 #### AddNewHabit
