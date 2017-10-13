@@ -1,4 +1,4 @@
-**Table of Contents**
+## Table of Contents
 1. [AddNewHabit](Use-Cases#addnewhabit)
 2. [ViewHabit](Use-Cases#viewhabit)
 3. [EditHabit](Use-Cases#edithabit)
@@ -20,6 +20,9 @@
 19. [SendFollowRequest](Use-Cases#sendfollowrequest)
 20. [ApproveFollowRequest](Use-Cases#approvefollowrequest)
 21. [ViewFriendsHabitHistory](Use-Cases#viewfriendshabithistory)
+
+
+***
 
 
 #### AddNewHabit
