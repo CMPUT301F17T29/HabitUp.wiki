@@ -1,6 +1,6 @@
 **Table of Contents**
 * [AddNewHabit](#AddNewHabit)
-* [ViewFriendsHabitHistory](#ViewFriendsHabitHistory)
+* [ViewFriendsHabitHistory|#ViewFriendsHabitHistory]
 
 #### AddNewHabit
 | **Use Case 1** | AddNewHabit |
