@@ -6,4 +6,4 @@
 * [[Requirements]]
 * [[Interface]]
 * [[Storyboard]]
-* [[Glossary & Information|Glossary-&-Information]]
+* [[Glossary and Information]]
