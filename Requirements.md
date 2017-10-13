@@ -39,12 +39,11 @@
 | **Participating Actors** | User |
 | **Goal** | User views Habit details |
 | **Trigger** | User chooses the View Habit option| 
-| **Precondition** | 1. User knows which Habit they want to view
-|                  | 2. The Habit exists|
+| **Precondition** | User knows which Habit they want to view; Habit must exist |
 | **Postcondition** | On Success the user views the details of the Habit |
-| **Basic Flow** | Displays habit info |
+| **Basic Flow** | System displays Habit info |
 | **Exceptions** |  |
-| **Qualities** |  |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -52,23 +51,35 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-| **Use Case** |3: EditHabit |
+| **Use Case** | 3: EditHabit |
 |:--- | --- |
-| **Related User Story** | US 01.04.01 |
+| **Related User Story** | US 01.04.01, US 01.06.01 |
 | **Participating Actors** | User |
-| **Goal** | User edit a habit |
-| **Trigger** | User choose the EditHabit option| 
-| **Precondition** | 1.User knows which habit they want to edit|
-|                  | 2.The Habit exists|
-| **Postcondition** | On success, modified habit is stored and a success message is displayed|
-| **Basic Flow** |Display habit info
-|                |User modifies habit information
-|                |System stores habit info
-|                |System displays success message
-| **Exceptions** | 1.Edit habit name to the name has existed
-|                | 1.1 System display an error
-| **Qualities** |  |
-| **Constraints** |  |
+| **Goal** | User edits a Habit |
+| **Trigger** | User chooses the Edit Habit option | 
+| **Precondition** | 1. User knows which habit they want to edit |
+|                  | 2. The Habit exists |
+| **Postcondition** | On success, modified Habit is stored and a success message is displayed |
+| **Basic Flow** | 1. System displays Habit name
+|                | 2. User optionally modifies Habit name
+|                | 3. System displays Habit reason
+|                | 4. User optionally modifies Habit reason
+|                | 5. System displays Habit start date
+|                | 6. User optionally modifies Habit start date
+|                | 7. System displays Habit days of the week
+|                | 8. User optionally modifies Habit days of the week
+|                | 9. System stores habit info
+|                | 10. System displays success message
+| **Exceptions** | If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding. |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Constraints** | 2a. Habit name is required |
+|                 | 2b. Habit name must be unique |
+|                 | 2c. Habit name must not be more than 20 characters |
+|                 | 4a. Habit reason is required |
+|                 | 4b. Habit reason must not be more than 30 characters |
+|                 | 6a. Start date is required |
+|                 | 6b. Start date must be on original start date or later |
+|                 | 8a. At least one day of the week must be selected |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -80,19 +91,20 @@
 | **Related User Story** | US 01.05.01|
 | **Participating Actors** | User |
 | **Goal** | The selected Habit is deleted |
-| **Trigger** |User chooses the delete option| 
-| **Precondition** |1.User knows which habit they want to delete|
-|                  |2.The Habit exists|
+| **Trigger** | User chooses the Delete Habit option|  
+| **Precondition** | 1. User knows which Habit they want to delete |
+|                  | 2. The Habit exists |
 | **Postcondition** |On success: 
-|                   |   1.The habit is deleted|
-|                   |   2.Any habit events associated with the habit are deleted|
-| **Basic Flow** |1.System warns user that any habit events associated with the habit will also be deleted|
-|                |2.System prompts user to proceed|
-|                |3.System updates habit information|
-|                |4.System displays success message|
-| **Exceptions** |1.User cancels the deletion|
-|                |2.System returns to the previous screen|
-| **Qualities** |  |
+|                   |   1. The Habit is deleted |
+|                   |   2. Any HabitEvents associated with the Habit are deleted |
+| **Basic Flow** | 1. System warns User that any HabitEvents associated with the Habit will also be deleted |
+|                | 2. System prompts User to proceed |
+|                | 3. System removes Habit |
+|                | 4. System removes all associated HabitEvents |
+|                | 5. System displays success message |
+| **Exceptions** | 2. User cancels the deletion |
+|                |    * System returns to the previous screen |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -104,13 +116,14 @@
 |:--- | --- |
 | **Related User Story** | US 01.07.01 |
 | **Participating Actors** | User |
-| **Goal** | User views habits that they have to do for today |
+| **Goal** | User views Habits that they have to do for today |
 | **Trigger** | User chooses the ViewTodaysHabits option | 
-| **Precondition** |User has habit event for today|
-| **Postcondition** |On success, User can view the today habit event|
-| **Basic Flow** |Display today habit event|
-| **Exceptions** ||
-| **Qualities** |  |
+| **Precondition** | Habit(s) is/are set for a day of the week that corresponds to today |
+| **Postcondition** | On success, User views the Habit list for today |
+| **Basic Flow** | 1. System displays Habits |
+| **Exceptions** | 1. No Habits are set for today |
+|                |    * System displays a message stating that no Habits are set for today |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -122,13 +135,13 @@
 |:--- | --- |
 | **Related User Story** | US 01.08.01|
 | **Participating Actors** | User |
-| **Goal** | User views a graphical and statistical habit status indicator |
+| **Goal** | User views a graphical and statistical Habit status indicator |
 | **Trigger** | User choose the ViewHabitOverview option | 
-| **Precondition** |User has habits|
-| **Postcondition** |On success, User can view the detail of habit|
-| **Basic Flow** |Display User’s habit including how closely I am following its plan|
-| **Exceptions** ||
-| **Qualities** |  |
+| **Precondition** | User has Habits |
+| **Postcondition** | On success, User views the stats of their Habits |
+| **Basic Flow** | 1. System displays User Habit statistics |
+| **Exceptions** |  |
+| **Qualities** | System is responsive and reactive. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
@@ -138,22 +151,32 @@
 
 | **Use Case** | 7: AddHabitEvent |
 |:--- | --- |
-| **Related User Story** | US 02.01.01 |
-| **Participating Actors** | User |
+| **Related User Story** | US 02.01.01, US 02.07.01 |
+| **Participating Actors** | User, System Administrator |
 | **Goal** | User adds a HabitEvent |
-| **Trigger** | User choose the AddHabitEvent option | 
-| **Precondition** |User knows which habit they select and they want to add habit events including comments(optional) and photograph(optional)|
-| **Postcondition** |On success, new habit event is stored and a success message is displayed|
-| **Basic Flow** |1.System prompts the User to enter for the habit: |
-|                |    a.comments(optional)|
-|                |    b.photograph(optional)|
-|                |    c.Current location(optional)|
-|                |2.User enters habit event information|
-|                |3.System stores habit event information|
-|                |4.System displays success message|
-| **Exceptions** ||
-| **Qualities** |  |
-| **Constraints** |  |
+| **Trigger** | User chooses the AddHabitEvent option | 
+| **Precondition** | User knows the Habit for which they want to add a HabitEvent |
+| **Postcondition** | On success, new HabitEvent is stored and a success message is displayed |
+| **Basic Flow** | 1. System prompts the User to select the corresponding Habit for the HabitEvent |
+|                | 2. User selects the HabitEvent
+|                | 3. System prompts the User to enter a comment
+|                | 4. User optionally enters a comment
+|                | 5. System prompts the user to attach a photograph
+|                | 6. User optionally attaches a photograph from the camera or photo library
+|                | 7. System prompts the user to identify a location
+|                | 8. User optionally enables location tagging
+|                | 9. System creates and stores HabitEvent |
+|                | 10. System displays success message |
+| **Exceptions** | 4. Comment contains inadmissible characters |
+|                |    * System displays an error message and prompts the User to correct the comment input |
+|                | 6. Photo is corrupt or cannot be attached |
+|                |    * System displays an error message and prompts the User to select another photo |
+|                | 8. Location data is disabled or cannot be retrieved |
+|                |    * System displays an error message and notifies the User that location tagging was unsuccessful |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Constraints** | 4a. Comment must be no more than 20 characters |
+|                 | 6a. Photo must be less than 65536 bytes |
+|                 | 8a. Location data must be active and available |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
