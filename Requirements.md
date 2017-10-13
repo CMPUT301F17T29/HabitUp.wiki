@@ -16,24 +16,16 @@
 |                | 8. The User selects which days of the week the Habit should occur
 |                | 9. System stores habit information
 |                | 10. System displays success message |
-| **Exceptions** | 2.  Habit name already exists
-|                |     * System displays an error
-|                |     * System returns to step 1
-|                | 2.  Habit name is over 20 characters
-|                |     * System displays an error
-|                |     * System returns to step 1
-|                | 2.  Habit name not provided
-|                |     * System prompts user for mandatory habit name
-|                | 4.  Reason not provided
-|                |     * System prompts user for mandatory reason
-|                | 6.  Start date not provided
-|                |     * System prompts user for mandatory start date
-|                | 6.  Start date before today
-|                |     * System prompts user that start date must be at least today
-|                | 8.  Days of the week not provided
-|                |     * System prompts user for mandatory days of the week |
-| **Qualities** |  |
-| **Constraints** |  |
+| **Exceptions** | If a Constraint is violated, the System displays an error message and prompts the User to correct their inputs before proceeding. |
+| **Qualities** | System is responsive and reactive. If offline, system stores data locally to sync when connectivity is restored. |
+| **Constraints** | Habit name must not be more than 20 characters |
+|                 | Habit name must be unique |
+|                 | Habit name is required |
+|                 | Habit reason is required |
+|                 | Habit reason must not be more than 30 characters |
+|                 | Start date is required |
+|                 | Start date must be on today's date or later |
+|                 | At least one day of the week must be selected |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
