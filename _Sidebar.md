@@ -6,4 +6,5 @@
 * [[Use Cases]]
 * [[Interface]]
 * [[Storyboard]]
+* [[UML]]
 * [[Glossary and Information]]
