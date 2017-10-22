@@ -13,6 +13,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 | Shuyang Li    | shuyang2 | acsyl        |
 
 **TA**: [Chi Zhang](mailto:chi7@ualberta.ca)
+**Email the Group**: [Click Here](mailto:jeff.cho@ualberta.ca,barboza@ualberta.ca,theise@ualberta.ca,alido@ualberta.ca,shuyangli@ualberta.ca)
 
 ## Project Links
 
