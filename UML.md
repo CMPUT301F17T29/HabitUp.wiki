@@ -1,4 +1,4 @@
-[Link to full-size image](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/UML.png)
+[Link to full-size image](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/UML.png)
 
-![](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/UML.png)
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/UML.png)
 
