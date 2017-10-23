@@ -6,6 +6,8 @@ We will be meeting on Mon, 16 Oct to complete Project 3.  Whatever we are unable
 #### Project 4: Mon, 13 Nov
 We have identified a set of core functionalities and associated classes, methods, and views which will be essential for delivering a functional vertical slice for Project 4.  Starting construction on these after the delivery of Project 2 gives us 4 weeks of work to complete them.  We are also cognizant that most members have midterms during these four weeks.
 
+UPDATE: Shari and Shuyang will start implementing the Views while the rest of us work on Controllers and fleshing out the actual implementation for our Entity classes.  As the Views become complete, we will start switching over to working on the Activity classes that interface with those Views.
+
 #### Project 5: Mon, 4 Dec
 From there, we have the additional functionality, intensive bugtesting, and polish which will take us to Project 5, an additional 3 weeks of work, but with Reading Week in that span.  Therefore, the majority of the work comes in for Project 4, giving us a little more leeway for Project 5, and also accounting for the possibility that we are unable to fully complete some planned tasks for Project 4, which gives us overflow capacity.
 
@@ -36,7 +38,7 @@ By the time we are working on Project 5, we should be well into the workflow and
    * View: HabitList
 
 ### User Home View: 
-- [ ] Use Case 5: ViewTodaysHabits - _Assigned @someone1, @someone2_
+- [ ] Use Case 5: ViewTodaysHabits - _Assigned @barboza, @someone2_
    * Class: Habit
    * View: UserHomeView
 
