@@ -22,98 +22,52 @@ By the time we are working on Project 5, we should be well into the workflow and
 
 ### Habit Activities: 
 - [ ] Use Case 1: AddNewHabit - _Assigned @someone1, @someone2_
-   * Class: Habit
-   * View: HabitList, AddHabit
 
 - [ ] Use Case 2: ViewHabit - _Assigned @someone2, @someone3_
-   * Class: Habit
-   * View: ViewEditHabit
 
 - [ ] Use Case 3: EditHabit - _Assigned @someone3, @someone4_
-   * Class: Habit
-   * View: ViewEditHabit
 
 - [ ] Use Case 4: DeleteHabit - _Assigned @someone4, @someone5_
-   * Class: Habit
-   * View: HabitList
 
 ### User Home View: 
 - [ ] Use Case 5: ViewTodaysHabits - _Assigned @barboza, @someone2_
-   * Class: Habit
-   * View: UserHomeView
 
 ### Habit Event Activities: 
 - [ ] Use Case 7: AddHabitEvent - _Assigned @someone1, @someone2_
-   * Class: HabitEvent
-   * View: HabitHistory
-      - View: AddHabitEvent
 
 - [ ] Use Case 8: ViewHabitEvent - _Assigned @someone2, @someone3_
-   * Class: HabitEvent
-   * View: ViewEditHabitEvent
 
 - [ ] Use Case 9: EditHabitEvent - _Assigned @someone3, @someone4_
-   * Class: HabitEvent
-   * View: ViewEditHabitEvent
 
 - [ ] Use Case 10: DeleteHabitEvent - _Assigned @someone4, @someone5_
-   * Class: HabitEvent
-   * View: HabitHistory
 
 ### User Activities: 
 - [ ] Use Case 11: AddUserAccount - _Assigned @someone1, @someone2_
-   * Class: UserAccount
-   * View: Login
-   * View: Signup
-   * View: UserHomeView
 
 - [ ] Use Case 12: ViewHabitHistory - _Assigned @someone2, @someone3_
-   * Class: HabitEvent
-   * View: UserHabitHistory
 
 - [ ] Use Case 13: ViewFilteredHabitHistory - _Assigned @someone3, @someone4_
-   * Class: HabitEvent
-   * View: UserHabitHistory
 
 - [ ] Use Case 14: ViewSearchedHabitHistory - _Assigned @someone4, @someone5_
-   * Class: HabitEvent
-   * View: UserHabitHistory
-
 
 
 ## Milestone 5: Mon, 4 Dec
 
 ### User Home View
 - [ ] Use Case 6: ViewHabitsOverview - _Assigned @someone1_
-   * Class: Habit
-   * View: ViewHabitStats
 
 ### Map Activities: 
 - [ ] Use Case 15: ViewMappedHabitHistory - _Assigned @someone2_
-   * Class: HabitEvent
-   * View: ViewMap
 
 - [ ] Use Case 16: ViewMappedFriendsHistory - _Assigned @someone3_
-   * Class: HabitEvent
-   * View: ViewMap
 
 - [ ] Use Case 17: ViewMappedLocalHabitHistory - _Assigned @someone4_
-   * Class: HabitEvent
-   * View: ViewMap
 
 ### Friend Activities: 
 - [ ] Use Case 18: SearchForFriends - _Assigned @someone5_
-   * Class: UserProfile
-   * View: FindFriends
 
 - [ ] Use Case 19: SendFollowRequest - _Assigned @someone1_
-   * Class: UserProfile, FollowRequest
-   * View: FindFriends
 
 - [ ] Use Case 20: ApproveFollowRequest - _Assigned @someone2_
-   * Class: UserProfile, FollowRequest
-   * View: UserFollowRequests
 
 - [ ] Use Case 21: ViewFriendsHabitHistory - _Assigned @someone3_
-   * Class: UserProfile, Habit
-   * View: FriendsHabitHistory
