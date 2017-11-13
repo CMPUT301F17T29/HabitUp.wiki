@@ -29,7 +29,7 @@ HabitUp is an Open Source software made available through the GNU General Public
    * Version 5.6.3
    * Library dependency in Android Studio
 
-* **[CircleImageView for Profile Photo](https://github.com/hdodenhof/CircleImageView)
+* **[CircleImageView for Profile Photo](https://github.com/hdodenhof/CircleImageView)**
    * Used IAW Apache License v2.0 - Copyright 2014 - 2017 Henning Dodenhof
    * Version 2.2.0
    * Library dependency in Android Studio
