@@ -19,7 +19,7 @@ HabitUp is an Open Source software made available through the GNU General Public
 >    along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 ## Reuse Statement
-* **[https://github.com/searchbox-io/Jest/tree/master/jest-droid](JestDroid)**
+* **[JestDroid for ElasticSearch](https://github.com/searchbox-io/Jest/tree/master/jest-droid)** 
    * Used according to Apache License v2.0
    * Version 2.0.1
    * JAR obtained from lab GitHub repo
