@@ -22,7 +22,9 @@ HabitUp is an Open Source software made available through the GNU General Public
 
 * **User**: a User refers to a human end-user of the application, who invoke methods and interactions on the application (adapted from Wikipedia definition of [End User](https://en.wikipedia.org/wiki/User_(computing)#End_user))
 
-* **User Account**: a User Account is the system's way of storing and interacting with Users.  A User Account has Levels, Attributes, associated Habits, and logged HabitEvents.  As Users and User Accounts are very closely linked concepts, the documentation will sometimes refer to both with the umbrella term of User.  However, semantically, the User is the external agent invoking methods and interactions and the User Account is a system implementation which represents the User.
+* **User Account**: a User Account is the system's way of storing and interacting with Users.  A User Account has Levels, Attributes, a unique username, a display name, and optionally a photo.  It is associated with Habits, and HabitEvents.  As Users and User Accounts are very closely linked concepts, the documentation will sometimes refer to both with the umbrella term of User.  However, semantically, the User is the external agent invoking methods and interactions and the User Account is a system implementation which represents the User.
+
+* **Sign Up**: the process of creating a new User Account.  Once signed up, a User can sign in to the app using their unique username, and access all of their stored data.
 
 * **User Profile**: the User Profile refers to the information about the UserAccount, often in the context of a UI view.  For example, the home view displays the User's photo, real name, current level, and Attribute statistics: this is their User Profile.
 
@@ -32,13 +34,19 @@ HabitUp is an Open Source software made available through the GNU General Public
 
 * **Habit**: a Habit is defined as a category of planned actions which can be undertaken by the user on defined days of the week; examples include "Go to the gym on Mon Wed Fri" or "review class readings every Tue".  A Habit necessarily also represents the forecasting of actions to be taken on those days, but those actions are not considered completed until a HabitEvent is created for them.
 
+* **Habit Statistics**: Habit Statistics denote the User's progress in a specific Habit measured by how many times the Habit was completed according to the schedule, as measured from the Habit's set start date.  The statistics also track how many times a Habit was completed outside of the intended schedule, counting these as extras.  If a User completes the Habit on every scheduled date since its start, they would be said to have a 100% rate on that Habit.
+
 * **HabitEvent**: a HabitEvent describes a specific instance of the Habit on a specific date, where a HabitEvent exists only for actions completed, not projected.  For example, there could be a HabitEvent for Mon, 9 Oct 2017 corresponding to the habit "Go to the gym on Mon Wed Fri".  HabitEvents can contain additional data, such as a photo or comments.
 
 * **Habit History**: the Habit history refers to a list of HabitEvents pertaining to one or more User Accounts, usually listed in reverse chronological order.  Since there are multiple kinds of Habit Histories, this term will be further specified in documentation whenever referenced.
 
+* **Filtered Habit History**: a Filtered Habit History is the Habit History of a User which is selective, specifically by Habit.  While a Habit History displays all HabitEvents pertaining to the User, a Filtered Habit History shows the Habit History for a specific Habit as selected by the User.
+
+* **Searched Habit History**: a Searched Habit History is a selective Habit History, displaying the HabitEvents from all Habits for a User, where those HabitEvents have comments matching a search string specified by the User.
+
 * **Level**: the Level of a User Account is a quantified indicator of their overall progress, with higher levels representing higher Habit fulfillment and engagement with the app.  Like an RPG system, Users begin at Level 1 and gain levels as they fulfill more Habits.  Levels confer additional perks, such as increased Attributes.
 
-* **EXP**: EXP, or Experience, is the reward gained by completing planned Habits.  Each Level has a target EXP, which, once met, advances the User to the next Level.  
+* **XP**: XP, or eXPerience, is the reward gained by completing planned Habits.  Each Level has a target EXP, which, once met, advances the User to the next Level.
 
 * **Attribute**: an Attribute is a quantified field of a User Account which corresponds to their profile's RPG stats.  They are the gamified incentives for the User to continue to fulfill their Habit patterns without missing any planned occurrences.
 
