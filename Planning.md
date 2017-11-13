@@ -1,5 +1,8 @@
 # Overall Breakdown:
 
+#### Project Planning Update 13 Nov 2017
+
+
 #### Project 3: Mon, 23 Oct
 We will be meeting on Mon, 16 Oct to complete Project 3.  Whatever we are unable to complete during co-working time will be split up and assigned as deliverables for a follow-up meeting on Fri, 20 Oct for finalization, with interim communication and coordination occurring over Slack.  As we have already conceptualized our app with an object-oriented approach, and clarified much of our design decisions and interactions during the work for Project 2, we believe this will be a smooth project segment.
 
@@ -21,53 +24,53 @@ By the time we are working on Project 5, we should be well into the workflow and
 ## Milestone 4: Mon, 13 Nov
 
 ### Habit Activities: 
-- [ ] Use Case 1: AddNewHabit - _Assigned @someone1, @someone2_
+- [x] Use Case 1: AddNewHabit 
 
-- [ ] Use Case 2: ViewHabit - _Assigned @someone2, @someone3_
+- [x] Use Case 2: ViewHabit 
 
-- [ ] Use Case 3: EditHabit - _Assigned @someone3, @someone4_
+- [x] Use Case 3: EditHabit 
 
-- [ ] Use Case 4: DeleteHabit - _Assigned @someone4, @someone5_
+- [x] Use Case 4: DeleteHabit
 
 ### User Home View: 
-- [ ] Use Case 5: ViewTodaysHabits - _Assigned @barboza, @someone2_
+- [x] Use Case 5: ViewTodaysHabits 
 
 ### Habit Event Activities: 
-- [ ] Use Case 7: AddHabitEvent - _Assigned @someone1, @someone2_
+- [x] Use Case 7: AddHabitEvent 
 
-- [ ] Use Case 8: ViewHabitEvent - _Assigned @someone2, @someone3_
+- [x] Use Case 8: ViewHabitEvent
 
-- [ ] Use Case 9: EditHabitEvent - _Assigned @someone3, @someone4_
+- [x] Use Case 9: EditHabitEvent
 
-- [ ] Use Case 10: DeleteHabitEvent - _Assigned @someone4, @someone5_
+- [x] Use Case 10: DeleteHabitEvent
 
 ### User Activities: 
-- [ ] Use Case 11: AddUserAccount - _Assigned @someone1, @someone2_
+- [x] Use Case 11: AddUserAccount
 
-- [ ] Use Case 12: ViewHabitHistory - _Assigned @someone2, @someone3_
+- [x] Use Case 12: ViewHabitHistory 
 
-- [ ] Use Case 13: ViewFilteredHabitHistory - _Assigned @someone3, @someone4_
+- [x] Use Case 13: ViewFilteredHabitHistory
 
-- [ ] Use Case 14: ViewSearchedHabitHistory - _Assigned @someone4, @someone5_
+- [x] Use Case 14: ViewSearchedHabitHistory
 
 
 ## Milestone 5: Mon, 4 Dec
 
 ### User Home View
-- [ ] Use Case 6: ViewHabitsOverview - _Assigned @someone1_
+- [ ] Use Case 6: ViewHabitsOverview
 
 ### Map Activities: 
-- [ ] Use Case 15: ViewMappedHabitHistory - _Assigned @someone2_
+- [ ] Use Case 15: ViewMappedHabitHistory
 
-- [ ] Use Case 16: ViewMappedFriendsHistory - _Assigned @someone3_
+- [ ] Use Case 16: ViewMappedFriendsHistory
 
-- [ ] Use Case 17: ViewMappedLocalHabitHistory - _Assigned @someone4_
+- [ ] Use Case 17: ViewMappedLocalHabitHistory
 
 ### Friend Activities: 
-- [ ] Use Case 18: SearchForFriends - _Assigned @someone5_
+- [ ] Use Case 18: SearchForFriends
 
-- [ ] Use Case 19: SendFollowRequest - _Assigned @someone1_
+- [ ] Use Case 19: SendFollowRequest
 
-- [ ] Use Case 20: ApproveFollowRequest - _Assigned @someone2_
+- [ ] Use Case 20: ApproveFollowRequest
 
-- [ ] Use Case 21: ViewFriendsHabitHistory - _Assigned @someone3_
+- [ ] Use Case 21: ViewFriendsHabitHistory
