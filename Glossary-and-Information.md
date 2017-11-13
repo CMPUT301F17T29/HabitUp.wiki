@@ -18,6 +18,13 @@ HabitUp is an Open Source software made available through the GNU General Public
 >    You should have received a copy of the GNU General Public License
 >    along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
+## Reuse Statement
+* **[https://github.com/searchbox-io/Jest/tree/master/jest-droid](JestDroid)**
+   * Used according to Apache License v2.0
+   * Version 2.0.1
+   * JAR obtained from lab GitHub repo
+
+
 ## Glossary
 
 * **User**: a User refers to a human end-user of the application, who invoke methods and interactions on the application (adapted from Wikipedia definition of [End User](https://en.wikipedia.org/wiki/User_(computing)#End_user))
