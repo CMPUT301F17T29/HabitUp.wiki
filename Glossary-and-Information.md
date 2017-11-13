@@ -20,13 +20,27 @@ HabitUp is an Open Source software made available through the GNU General Public
 
 ## Reuse Statement
 * **[JestDroid for ElasticSearch](https://github.com/searchbox-io/Jest/tree/master/jest-droid)** 
-   * Used IAW Apache License v2.0
+   * Used IAW Apache License v2.0 - Copyright 2013 www.searchly.com
    * Version 2.0.1
    * JAR obtained from lab GitHub repo
+
 * **[Robotium Solo for Intent Testing](https://github.com/RobotiumTech/robotium/releases/tag/robotium-5.6.3)**
-   * Used IAW Apache License v2.0
+   * Used IAW Apache License v2.0 - Copyright www.robotium.org
    * Version 5.6.3
    * Library dependency in Android Studio
+
+* **[CircleImageView for Profile Photo](https://github.com/hdodenhof/CircleImageView)
+   * Used IAW Apache License v2.0 - Copyright 2014 - 2017 Henning Dodenhof
+   * Version 2.2.0
+   * Library dependency in Android Studio
+
+* **Other Packages Used from Android**:
+   * AppCompat v26.+
+   * Constraint-Layout v1.0.2
+   * Design v26.+
+   * CardView v26.0+
+   * RecyclerView v26.0+
+   * Support-Vector-Drawable 26.+
 
 
 ## Glossary
