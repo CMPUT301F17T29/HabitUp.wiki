@@ -65,20 +65,20 @@ By the time we are working on Project 5, we should be well into the workflow and
 ## Milestone 5: Mon, 4 Dec
 
 ### User Home View
-- [ ] Use Case 6: ViewHabitsOverview
+- [x] Use Case 6: ViewHabitsOverview
 
 ### Map Activities: 
-- [ ] Use Case 15: ViewMappedHabitHistory
+- [x] Use Case 15: ViewMappedHabitHistory
 
-- [ ] Use Case 16: ViewMappedFriendsHistory
+- [x] Use Case 16: ViewMappedFriendsHistory
 
-- [ ] Use Case 17: ViewMappedLocalHabitHistory
+- [x] Use Case 17: ViewMappedLocalHabitHistory
 
 ### Friend Activities: 
-- [ ] Use Case 18: SearchForFriends
+- [x] Use Case 18: SearchForFriends
 
-- [ ] Use Case 19: SendFollowRequest
+- [x] Use Case 19: SendFollowRequest
 
-- [ ] Use Case 20: ApproveFollowRequest
+- [x] Use Case 20: ApproveFollowRequest
 
-- [ ] Use Case 21: ViewFriendsHabitHistory
+- [x] Use Case 21: ViewFriendsHabitHistory
