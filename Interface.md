@@ -1,8 +1,31 @@
-## Prototype User Interface
+## Final User Interface
 
-[Full Size Image](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/Interface.png?raw=true)
+### Login
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Welcome.png)
 
-![](https://github.com/CMPUT301F17T29/HabitUp/blob/master/doc/Interface.png?raw=true)
+<br><br>
+### Sign Up
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/SignUp.png)
+
+<br><br>
+### Main Profile
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Profile.png)
+
+<br><br>
+### Edit Profile
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/EditProfile.png)
+
+<br><br>
+### Habit Status Statistics
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Status.png)
+
+<br><br>
+### Recent Event Statistics
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Graph.png)
+
+<br><br>
+### View Habits
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Habits.png)
 
 #### Credit for User Stats graph images:
 * Bar Graph: [Designed by Freepik](http://www.freepik.com/free-vector/set-of-green-graphics-in-flat-design_1256949.htm)
