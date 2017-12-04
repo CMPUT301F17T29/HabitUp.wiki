@@ -34,14 +34,25 @@ HabitUp is an Open Source software made available through the GNU General Public
    * Version 2.2.0
    * Library dependency in Android Studio
 
+* **[MPAndroidChart for Habit Stats](https://github.com/PhilJay/MPAndroidChart)**
+   * Used IAW Apache License v2.0 - Copyright 2016 Philipp Jahoda
+   * Version 3.0.2
+   * Library dependency in Android Studio
+
 * **Other Packages Used from Android**:
    * AppCompat v26.+
    * Constraint-Layout v1.0.2
-   * Design v26.+
+   * Design v26.1.0
    * CardView v26.0+
    * RecyclerView v26.0+
    * Support-Vector-Drawable 26.+
-
+   * JUnit v4.12
+   * Support-Annotations v26.1.0
+   * Test Runner v1.0.1
+   * Play-Services-Maps v11.0.4
+   * Play-Services-Base v11.0.4
+   * Play-Services-Location v11.0.4
+   * Android-Gif-Drawable v1.2.8
 
 ## Glossary
 
