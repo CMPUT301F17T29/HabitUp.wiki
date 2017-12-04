@@ -6,7 +6,6 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 
 | Name          | CCID     | Github ID    |
 | ------------- | -------- | ------------ |
-| Luis Alido    | alido    | alido8592    |
 | Shari Barboza | barboza  | sharibarboza |
 | Jeff Cho      | jaehyung | gojeffcho    | 
 | Ty Heise      | theise   | tyheise      |
@@ -14,7 +13,21 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 
 **TA**: [Chi Zhang](mailto:chi7@ualberta.ca)
 
-**Email the Group**: [Click Here](mailto:jeff.cho@ualberta.ca,barboza@ualberta.ca,theise@ualberta.ca,alido@ualberta.ca,shuyangli@ualberta.ca)
+**Email the Group**: [Click Here](mailto:jeff.cho@ualberta.ca,barboza@ualberta.ca,theise@ualberta.ca,shuyangli@ualberta.ca)
+
+## Project Part 5:
+1. Addressing TA Feedback: No feedback to address
+2. Code Base: [Development Branch](https://github.com/CMPUT301F17T29/HabitUp/tree/development) of HabitUp
+3. Code Documentation: [Javadoc Directory](https://github.com/CMPUT301F17T29/HabitUp/tree/master/javadoc) of HabitUp
+4. Test Cases: 
+   * Model tests in test/
+   * Intent tests in androidTest/
+5. Requirements Specification: [[Use Cases]], No change
+6. Object-Oriented Design: [UML Diagram](https://github.com/CMPUT301F17T29/HabitUp/wiki/UML) updated
+7. Release Planning: [[Project Planning|Planning]], no change from P4
+8. Reuse Statement: [[Glossary and Information|Glossary and Information]], no change from P4
+9. Delivered in lab
+10. [Video Demo Link](https://www.youtube.com/watch?v=Pny9S12C5g4&feature=youtu.be)
 
 ## Project Part 4:
 1. Addressing TA Feedback
