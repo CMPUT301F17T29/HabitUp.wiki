@@ -12,6 +12,26 @@
 ![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Profile.png)
 
 <br><br>
+### Navigation Drawer
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Drawer.png)
+
+<br><br>
+### View Habits
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Habits.png)
+
+<br><br>
+### Add Habit
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/AddHabit.png)
+
+<br><br>
+### Habit Event History
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/History.png)
+
+<br><br>
+### Add Habit Event
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/AddEvent.png)
+
+<br><br>
 ### Edit Profile
 ![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/EditProfile.png)
 
@@ -22,10 +42,6 @@
 <br><br>
 ### Recent Event Statistics
 ![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Graph.png)
-
-<br><br>
-### View Habits
-![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Habits.png)
 
 #### Credit for User Stats graph images:
 * Bar Graph: [Designed by Freepik](http://www.freepik.com/free-vector/set-of-green-graphics-in-flat-design_1256949.htm)
