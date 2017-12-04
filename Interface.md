@@ -43,6 +43,22 @@
 ### Recent Event Statistics
 ![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Graph.png)
 
+<br><br>
+### Find A User
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Find.png)
+
+<br><br>
+### Friend Requests
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Requests.png)
+
+<br><br>
+### View Friends
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Friends.png)
+
+<br><br>
+### View Map
+![](https://raw.githubusercontent.com/CMPUT301F17T29/HabitUp/master/doc/Map.png)
+
 #### Credit for User Stats graph images:
 * Bar Graph: [Designed by Freepik](http://www.freepik.com/free-vector/set-of-green-graphics-in-flat-design_1256949.htm)
 * Line plot: [Designed by Freepik](http://www.freepik.com/free-vector/business-data-infographic_780884.htm)
