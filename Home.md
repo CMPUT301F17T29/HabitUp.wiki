@@ -25,7 +25,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 5. Requirements Specification: [[Use Cases]], No change
 6. Object-Oriented Design: [UML Diagram](https://github.com/CMPUT301F17T29/HabitUp/wiki/UML) updated
 7. Release Planning: [[Project Planning|Planning]], no change from P4
-8. Reuse Statement: [[Glossary and Information|Glossary and Information]], no change from P4
+8. Reuse Statement: [[Glossary and Information|Glossary and Information]], updated
 9. Delivered in lab
 10. [Video Demo Link](https://www.youtube.com/watch?v=Pny9S12C5g4&feature=youtu.be)
 
