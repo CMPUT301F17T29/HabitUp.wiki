@@ -17,7 +17,7 @@ A habit-tracking app for Android that links your task completions to an RPG-like
 
 ## Project Part 5:
 1. Addressing TA Feedback: No feedback to address
-2. Code Base: [Development Branch](https://github.com/CMPUT301F17T29/HabitUp/tree/development) of HabitUp
+2. Code Base: [Master Branch](https://github.com/CMPUT301F17T29/HabitUp/) of HabitUp
 3. Code Documentation: [Javadoc Directory](https://github.com/CMPUT301F17T29/HabitUp/tree/master/javadoc) of HabitUp
 4. Test Cases: 
    * Model tests in test/
